@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# Excel temporary files
+~$*.xlsx
+
+# Practice and temporary files
+/daily_report_bot_Practise.py
+/test_excel.py
+/Weather screenshot.png
+/Day 1 Assignment.docx
