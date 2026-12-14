@@ -1,0 +1,45 @@
+
+{
+    "subject": "A majestic native Kangayam bull with a muscular grey-white body, prominent hump, exactly two naturally curved horns, expressive eyes, a traditional flower garland and subtle turmeric and kumkum decorations. A Tamil bull handler wearing a white cotton veshti and traditional thundu stands calmly beside the bull. Capture the powerful moment of anticipation before entering the Jallikattu arena.",
+    "setting": {
+        "place": "Traditional Vaadivasal, Alanganallur, Madurai, Tamil Nadu, India",
+        "era": "Contemporary rural Tamil Nadu",
+        "festival": "Jallikattu during the Pongal festival season",
+        "architecture": "Traditional Tamil masonry entrance, weathered walls, wooden gates and rural festival arena",
+        "environment": "Sugarcane stalks, traditional kolam, flower garlands, natural dusty ground and excited spectators behind protective barricades",
+        "time_of_day": "Late afternoon golden hour before sunset"
+    },
+    "lighting": "Natural sunlight consistent with the specified time of day, cinematic contrast, realistic shadows, subtle atmospheric dust and natural highlights on the bull",
+    "camera": {
+        "shot": "Wide establishing shot",
+        "lens": "35mm",
+        "angle": "Slightly low angle"
+    },
+    "palette": [
+        "Earthy brown",
+        "Warm gold",
+        "Cotton white",
+        "Charcoal grey",
+        "Natural green"
+    ],
+    "style": "High-budget Tamil cinema, cinematic photorealism, realistic animal anatomy, highly detailed textures, natural skin tones, professional colour grading, authentic Tamil cultural atmosphere, powerful and emotional visual storytelling",
+    "aspect_ratio": "16:9",
+    "avoid": [
+        "Extra horns",
+        "Distorted animal anatomy",
+        "Duplicated limbs",
+        "Deformed human faces",
+        "Incorrect Tamil cultural clothing",
+        "Generic North Indian festival decorations",
+        "Fantasy elements",
+        "Cartoon appearance",
+        "Artificial oversaturation",
+        "Excessive motion blur",
+        "Blood",
+        "Animal injuries",
+        "Animal cruelty",
+        "Watermarks",
+        "Logos",
+        "Text overlays"
+    ]
+}
