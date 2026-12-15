@@ -20,3 +20,8 @@ __pycache__/
 /test_excel.py
 /Weather screenshot.png
 /Day 1 Assignment.docx
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
