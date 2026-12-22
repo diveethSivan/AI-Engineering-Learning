@@ -1,0 +1,3580 @@
+[
+    {
+        "scheme_id": "TN_MTU2Ng==",
+        "scheme_name": "Training to Farmers",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Training to Farmers",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs.300 per farmer for 2 days.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:17:40.807054+00:00",
+            "scheme_id": "TN_MTU2Ng==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_ODAz",
+        "scheme_name": "Production of Foundation and Certified Seeds",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Production of Foundation and Certified Seeds",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs.1000 per quintal",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:17:44.086146+00:00",
+            "scheme_id": "TN_ODAz",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTI4MA==",
+        "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% cost of input limited to Rs. 250/- ha.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.\n\nSC/ST 24%, Farm Women 20%",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:17:47.353924+00:00",
+            "scheme_id": "TN_MTI4MA==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQ1MQ==",
+        "scheme_name": "Distribution of Rhizobium Packets - Oilseeds",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Rhizobium Packets - Oilseeds",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "A subsidy of 50% on the cost or Rs.100/-per ha whichever is less",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:17:50.641552+00:00",
+            "scheme_id": "TN_MTQ1MQ==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_NDQw",
+        "scheme_name": "Livelihood activities for asset less persons-2012",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=NDQw",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=NDQw",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Livelihood activities for asset less persons-2012",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": null,
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": null,
+            "introduced_on": null,
+            "description": "Loan assistance to Income Generation activities and Revolving Fund to Self Help Groups Subsidy-600/ Ha",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:17:53.903414+00:00",
+            "scheme_id": "TN_NDQw",
+            "quality_flags": [
+                "district_not_structured",
+                "funding_not_specified",
+                "application_process_not_specified",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTY4",
+        "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY4",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY4",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "20% of the cost of approved infrastructure items",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "To apply to SIPCOT",
+            "introduced_on": null,
+            "description": "Outside a radius of 30 kms from Chennai City Centre",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:17:57.192473+00:00",
+            "scheme_id": "TN_MTY4",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQ1Mg==",
+        "scheme_name": "Production of Foundation Seeds",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Production of Foundation Seeds",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs.1000/- per quintal SC/ST 24%, Farm Women 20%",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.\n\nSC/ST 24%, Farm Women 20%",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:00.504854+00:00",
+            "scheme_id": "TN_MTQ1Mg==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQ5MQ==",
+        "scheme_name": "Distribution of Gypsum",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Gypsum",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% on the cost of Material plus transport limited to Rs. 750/- per Ha.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.\n\nSC/ST 24%, Farm Women 20%",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:03.781074+00:00",
+            "scheme_id": "TN_MTQ5MQ==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQzNw==",
+        "scheme_name": "Distribution of manually operated Plant Protection Equipment",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQzNw==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQzNw==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of manually operated Plant Protection Equipment",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "A subsidy of 50% on the cost of equipment or Rs. 800/- whichever is less",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.\n\nSC/ST 24%, Farm Women 20%",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:07.056899+00:00",
+            "scheme_id": "TN_MTQzNw==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTMxNA==",
+        "scheme_name": "Pipes carrying water from source to field - Pulses ISPOM",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTMxNA==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTMxNA==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Pipes carrying water from source to field - Pulses ISPOM",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Subsidy of 50% cost or Rs.15000 for water carrying pipes upto 800m and all types of pipes(PVC HDPE etc.,) and all size as per the requirement of the farmer.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers are eligible limited to target 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:10.327710+00:00",
+            "scheme_id": "TN_MTMxNA==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_Mjg=",
+        "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjg=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjg=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% of the project cost",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Not applicable",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:13.593958+00:00",
+            "scheme_id": "TN_Mjg=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_OTE2",
+        "scheme_name": "Distribution of Rhizobium",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTE2",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTE2",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Rhizobium",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% on the cost of Rhizobium or Rs.100/- per ha. whichever is less.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.\n\nSC/ST 24%, Farm Women 20%",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:16.865466+00:00",
+            "scheme_id": "TN_OTE2",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQzOA==",
+        "scheme_name": "Distribution of Soil Health card",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQzOA==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQzOA==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Soil Health card",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": null,
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": null,
+            "introduced_on": null,
+            "description": "Soil health card will be distributed to all the farmers who have offered the soil sample for testing by paying prescribed fee of Rs.5/- each for Macro and Micro nutrient testing",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:20.103937+00:00",
+            "scheme_id": "TN_MTQzOA==",
+            "quality_flags": [
+                "district_not_structured",
+                "funding_not_specified",
+                "application_process_not_specified",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_Nw==",
+        "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Nw==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=Nw==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% of stamp duty and registration charges",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "All new Micro and Small Enterprises",
+            "introduced_on": null,
+            "description": "Industrial Estates developed by TANSIDCO or Govt.\n\n251 backward blocks as listed in Annexure I",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:23.345933+00:00",
+            "scheme_id": "TN_Nw==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTA1OQ==",
+        "scheme_name": "Training of Farmers on Pulses Production Technologies",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Training of Farmers on Pulses Production Technologies",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "A provision of Rs.15000 per batch of 50 farmers",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.\n\nSC/ST 24%, Farm Women 20%",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:26.607244+00:00",
+            "scheme_id": "TN_MTA1OQ==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_OTIw",
+        "scheme_name": "Distribution of Certified seeds - Oil Seeds",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTIw",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTIw",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Certified seeds - Oil Seeds",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% of the cost of seed or Rs. 1200/-perquintal whichever is less",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:29.832378+00:00",
+            "scheme_id": "TN_OTIw",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQxMg==",
+        "scheme_name": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQxMg==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQxMg==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "24% flow to SC/ST 30% flow to Women farmer",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Village Level Assistant Agricultural officer\n\nBlock Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture\n\nDistrict Level Joint Director of Agriculture",
+            "introduced_on": null,
+            "description": "i) Production of Foundation and Certified Seeds – Seeds produced and supplied to the Department are entitled for a subsidy of 1000 per quintal.\n\nii) Distribution of Certified seeds – 50% of the cost of seed (maximum ` 1200/- per quintal)\n\niii) Compact Block Demonstration of 5 Ha. each – 50% subsidy on the cost of inputs with maximum limit per Demonstration Groundnut - ` 4000/- Gingelly, - ` 1500/- Sunflower - ` 2500/-\n\niv) Distribution of Rhizobium Packets – A subsidy of 50% on the cost (maximum ` 100/- per ha) v) Organizing Integrated Pest Management Demonstration of 10 ha each – A provision of ` 22680/- is made towards the cost of inputs to layout the demonstration and for Training.\n\nvi) Distribution of Gypsum – 50% of the cost of material plus transport charges (maximum ` 750/- per ha.)\n\nvii) Distribution of Plant Protection Equipment – a) For Manually operated sprayers 50%subsidy in the cost of equipment (maximum ` 800/-) b) For Power operated sprayers 50%subsidy in the cost of equipment (maximum ` 2000/-)\n\nviii) Training of Farmers on Oilseeds Production Technologies – A provision of ` 15000/- per batch of 50 farmers towards incidental charges\n\nix) Distribution of Bio- Pesticides – 50% Subsidy (maximum ` 250/Ha.) x) Distribution of Weedicides – 50% Subsidy (maximum ` 500/Ha) xi) Pipes carrying water from source to field: A subsidy of 50% in the cost or maximum of ` 15,000 whichever is less for water carrying pipes upto 800 meter and all types of pipes (PVC/ HDPE etc.,) and all size as per the requirement of the farmer\n\nxii) Combined Nutrient Spray for groundnut. A subsidy of ` 200/- per ha for spraying of nutrient mixture of DAP,Ammonium Sulphate and Borax.",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:33.116899+00:00",
+            "scheme_id": "TN_MTQxMg==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQwMQ==",
+        "scheme_name": "Quality Paddy seed Distribution",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Quality Paddy seed Distribution",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "5 per kg of certified paddy seeds",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Village Level Assistant Agricultural officer\n\nBlock Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture\n\nDistrict Level Joint Director of Agriculture",
+            "introduced_on": "2011-08-22",
+            "description": "A subsidy of 5 per kg of certified paddy seeds will be allowed in the sale price at the time of purchase in the Agricultural Extension Centers.",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:36.393130+00:00",
+            "scheme_id": "TN_MTQwMQ==",
+            "quality_flags": [
+                "district_not_structured",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTY3",
+        "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY3",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY3",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Quantum of incentives 20% of the area",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "To apply to SIPCOT",
+            "introduced_on": null,
+            "description": "All new / expansion schemes of SIPCOT Industrial Estates",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:39.651651+00:00",
+            "scheme_id": "TN_MTY3",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTE0Mw==",
+        "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs.4000/-per demonstration of 1 ha. each",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:42.906736+00:00",
+            "scheme_id": "TN_MTE0Mw==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTU=",
+        "scheme_name": "Generator subsidy",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Generator subsidy",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "25% on the cost of the generator sets upto 125 KVA capacity",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Within six months from the date of purchase of the generator set or date of installation of the generator set, whichever is later.",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:46.212326+00:00",
+            "scheme_id": "TN_MTU=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQyMQ==",
+        "scheme_name": "Production of Certified Seeds",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Production of Certified Seeds",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "A subsidy of Rs.1000/- per quintal",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.\n\nSC/ST 24%, Farm Women 20%",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:49.466444+00:00",
+            "scheme_id": "TN_MTQyMQ==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTUwMg==",
+        "scheme_name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTUwMg==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTUwMg==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "an assistance of Rs.4000/- towards the cost of inputs to organize the demonstration and Rs.4000/- to cover the land with Polythene sheet per ha will be provided.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:52.728067+00:00",
+            "scheme_id": "TN_MTUwMg==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQ=",
+        "scheme_name": "Special capital subsidy for thrust sector enterprises",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Special capital subsidy for thrust sector enterprises",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "15% of Plant and Machinery value",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Within one year from the Date of commencement of Production",
+            "introduced_on": null,
+            "description": "For 13 identified thrust sectors viz:- 1.Electrical and Electronics Industry 2. Leather and Leather goods. 3.Auto parts and components 4.Drugs and Pharmaceuticals 5. Solar Energy Equipment 6.Gold and Diamond Jewellery for exports 7. Pollution Control Equipments. 8. Sports Goods and Accessories. 9. Cost effective building material. 10. Readymade Garments. 11. Food Processing. 12. Plastic. 13. Rubber. 14. Any other industries to be notified by the Government from time to time.",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:56.022134+00:00",
+            "scheme_id": "TN_MTQ=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_ODIy",
+        "scheme_name": "Distribution of Minikits at free of cost",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Minikits at free of cost",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "100%",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:18:59.277554+00:00",
+            "scheme_id": "TN_ODIy",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_Mg==",
+        "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mg==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mg==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% rebate on stamp duty and registration charges.",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "To apply to SIPCOT",
+            "introduced_on": null,
+            "description": "Outside a radius of 30 kms from Chennai City Centre",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:02.533783+00:00",
+            "scheme_id": "TN_Mg==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MzM=",
+        "scheme_name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MzM=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MzM=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "15% of Project Cost",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Embedded in UYEGP Scheme itself",
+            "introduced_on": null,
+            "description": "Anywhere in Tamil Nadu",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:05.801014+00:00",
+            "scheme_id": "TN_MzM=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTM5OQ==",
+        "scheme_name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Premium ranges from Re.1 /- to Rs. 3 /- per Kg of seeds\n\nPremium for the production of Foundation class @ 7.5% to 30% over and above Local Market Rate and Certified class @ 5% to 20% over and above Local Market Rate per Kg of seed based on the oil seed",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. Separate allocation will be provided to SC/ST seed growers. Preference will be given to farm All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme.\n\nSeparate allocation will be provided to SC/ST seed growers.\n\nPreference will be given to farm women groups, Farmers Interest Groups.\n\nThe farmer so desirous of enrolling himself / herself will be given a training by the authorities concerned at the beginning of each year\n\nThe required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment of the Cost of the seed as per the sale price fixed by the Department.\n\nThe seeds supplied will have the Certification Tag issued by the Department of Seed Certification The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality.\n\nThe seed Farms should be registered by the Seed Producer viz., the Assistant Director of Agriculture of the respective Blocks on payment of the requisite fees\n\nOn satisfactorily fulfillment of the field standard during the entire period of the crop, the produce will be declared fit at the field level. This produce is called the Field Run Produce\n\nThis produce has to satisfy the standards of physical/ genetic purity, moisture levels and germination percentage as prescribed in the Certification standards\n\nThe produce after inspection by the Seed Certification Officer and with due permission will be moved to the nearest Seed Processing Unit owned by the Department of Agriculture\n\nThe farmer should bear the transport cost for the transport of the seed to the Seed Processing Unit.\n\nAfter moving the seed to the Seed Processing Unit, initially the farmer will be paid 90% of the Minimum Support Price as declared by the Civil Supplies Department The seeds will be processed in the Seed Processing Unit in the presence of the Seed Certification Officer.\n\nOn completion of the processing, sample will be drawn by the Seed Certification Officer to test the quality.\n\nThis sample will be sent to the concerned Seed Testing Lab for testing. The test results will be declared on completion of the testing at the Seed Testing Labs\n\nIf the seed lot fails to confirm the standards, the farmer has to repay the entire advance paid to him / her in one installment before getting back the stock.\n\nOn declaration of the results by the authorities as standard the produce will be considered as Seed material Now the farmer is entitled for full payment of the cost for seeds as per the Procurement price fixed for each crop and its class. The farmer will be paid the difference of cost between the full cost eligible and the amount of advance paid as 90%.",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:09.113906+00:00",
+            "scheme_id": "TN_MTM5OQ==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MjE=",
+        "scheme_name": "Price Preference for Micro and Small Enterprises in Government purchases",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MjE=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MjE=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Price Preference for Micro and Small Enterprises in Government purchases",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Upto 15% as provided in the Tamil Nadu Transparency in Tenders Act 1998.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "On participation in the Tender",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:12.378953+00:00",
+            "scheme_id": "TN_MjE=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTA0NA==",
+        "scheme_name": "Farmers Training",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Farmers Training",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs.5000/-",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to: Assistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "50 farmers / Agricultural labourers will be trained in a cluster with the financial assistance of Rs.5000/- per training.",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:15.621057+00:00",
+            "scheme_id": "TN_MTA0NA==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTE3",
+        "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE3",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE3",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Subsidy :1560/-",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "1)Chairman / District Collector, 2)Project Officer /Joint Director of Agriculture , DWDA, (PIA) at District level.\n\n1)Chief Executive Officer, State Level Nodal Agency, Chennai-32 (at State level)",
+            "introduced_on": null,
+            "description": "Demonstration for popularizing new crops/ varieties, and new technologies in Agriculture and allied sectors. Diversification of production systems like Dryland Horticulture, Agro Forestry, Household production system,Adoption of proven technology, activities like INM, IPM, Fodder development, Organic farming, Multiple cropping, Improved inter cropping seed village concept, Fisheries development in village ponds, farm ponds and tanks, Sericulture, back yard poultry,Livestock management and other micro enterprises etc. are carried out under this component.",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:18.923801+00:00",
+            "scheme_id": "TN_MTE3",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MjQ=",
+        "scheme_name": "Waiver of Earnest Money Deposit for participation in Tenders",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MjQ=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MjQ=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Waiver of Earnest Money Deposit for participation in Tenders",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "On items notified by the Government from time to time",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "On participation in the Tender",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:22.225353+00:00",
+            "scheme_id": "TN_MjQ=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQyMw==",
+        "scheme_name": "Distribution of Certified Seeds of maize",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Certified Seeds of maize",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% of the cost of the seed subject to a maximum of Rs.1200/-per Quintal whichever is less",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:25.504060+00:00",
+            "scheme_id": "TN_MTQyMw==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MjU=",
+        "scheme_name": "Subsidy on the cost of Patent Registration in India or abroad",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MjU=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MjU=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Subsidy on the cost of Patent Registration in India or abroad",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% on the cost of filing Patent Registration application",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Within 6 months from the date of receipt of Patent Registration",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:28.770188+00:00",
+            "scheme_id": "TN_MjU=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTIyOA==",
+        "scheme_name": "Organizing Block Demonstration",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTIyOA==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTIyOA==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Organizing Block Demonstration",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "A subsidy of 50% on the cost of inputs required to layout the demonstration of 5 ha each or Rs.2000/- whichever is less",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds SC/ST 24%, Farm Women 20%",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:32.025568+00:00",
+            "scheme_id": "TN_MTIyOA==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTY2",
+        "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY2",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY2",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Quantum of incentives-30% of the area",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "To apply to SIDCO",
+            "introduced_on": null,
+            "description": "All TANSIDCO Industrial Estates",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:35.275003+00:00",
+            "scheme_id": "TN_MTY2",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MjY=",
+        "scheme_name": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MjY=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MjY=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% on hall rent",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Not applicable",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:38.524554+00:00",
+            "scheme_id": "TN_MjY=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTc=",
+        "scheme_name": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTc=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTc=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "3% of the interest on term loan.",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "On quarterly basis through the respective financial institutions.",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:41.811865+00:00",
+            "scheme_id": "TN_MTc=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTM=",
+        "scheme_name": "Low Tension power tariff subsidy",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Low Tension power tariff subsidy",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "20% on power consumption charges for 36 months from Date of Commence -ment of Production or date of power connection whichever is later.",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "1.For issue of Eligibility Certificate (EC) Within three months from the date of commencement of production or date of power connection, whichever is later. 2. For submission of subsidy claims The first claim should be preferred within 30 days from the date of issue of EC. Subsequent claims should be submitted once in six months i.e. the bills raised by TNEB from January to June should be preferred before August 31st of the year and from July to December before 28th of February of the succeeding year",
+            "introduced_on": null,
+            "description": "251 industrially backward blocks as listed in Annexure I and Industrial Estates promoted by the Government and Agencies like SIPCOT, TANSIDCO (excluding industrial estates located within the radius of 50 kms from Chennai City Centre)\n\nAll 385 blocks in the State for Agro based enterprises",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:45.137854+00:00",
+            "scheme_id": "TN_MTM=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_Mjc=",
+        "scheme_name": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjc=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjc=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% on the cost of filing Trade Mark Registration application",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Within 6 months from the date of receipt of Trade Mark registration",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:48.385596+00:00",
+            "scheme_id": "TN_Mjc=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTA5Mw==",
+        "scheme_name": "Farmers Interest Group (FIG)",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Farmers Interest Group (FIG)",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs. 400 /- to Rs. 20,000/-",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "15 farmers per group) for Agricultural crops. An assistance of Rs.5000 per group towards purchase of office equipments, purchase of technical bulletins and setting up of Library - Training and acquisition of skills by farmer Members @ Rs.4000/- per group,issue of ID cards @ Rs.400/- per group and for district level meeting @Rs.20,000/- per meeting",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:51.650520+00:00",
+            "scheme_id": "TN_MTA5Mw==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTU2OQ==",
+        "scheme_name": "Pipes carrying water from source to field",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Pipes carrying water from source to field",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "subsidy on 50% cost or Rs.15000 for water carrying pipes upto 800m and all types of pipes(PVC HDPE etc.,) and all size as per the requirement of the farmer.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers are eligible limited to target 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:54.926774+00:00",
+            "scheme_id": "TN_MTU2OQ==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTY=",
+        "scheme_name": "Term loan obtained for Technology upgradation / modernisation schemes",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Term loan obtained for Technology upgradation / modernisation schemes",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "3% of the interest on term loan.",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "On quarterly basis through the respective financial institutions.",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:19:58.186646+00:00",
+            "scheme_id": "TN_MTY=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTE4",
+        "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE4",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE4",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Subsidy :1200/-",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "1)Chairman / District Collector, 2)Project Officer /Joint Director of Agriculture , DWDA, (PIA) at District level.\n\n1)Chief Executive Officer, State Level Nodal Agency, Chennai-32 (at State level)",
+            "introduced_on": null,
+            "description": "Loan assistance to Income Generation activities and Revolving Fund to Self Help Groups.",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:01.457087+00:00",
+            "scheme_id": "TN_MTE4",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MzE=",
+        "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MzE=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MzE=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Reimburseme nt upto 50% of the tuition fees",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Not applicable.",
+            "introduced_on": null,
+            "description": "Skill Development training Schemes for the benefit of educated unemployed youth and Skill Upgradation training Schemes for upgrading skills of existing employees of Micro, Small and Medium Manufacturing Enterprises.\n\nAnywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:04.750141+00:00",
+            "scheme_id": "TN_MzE=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTI1NA==",
+        "scheme_name": "Micro Nutrient spray",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI1NA==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI1NA==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Micro Nutrient spray",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "A subsidy of 50% or Rs.70/- per ha whichever is less.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers are eligible limited to target 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:08.007643+00:00",
+            "scheme_id": "TN_MTI1NA==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTk=",
+        "scheme_name": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTk=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTk=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "3% of the interest on term loan.",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "On quarterly basis through the respective financial institutions.",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:11.297929+00:00",
+            "scheme_id": "TN_MTk=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_ODk5",
+        "scheme_name": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODk5",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODk5",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs.1,12,500 per batch of 50 farmers for 3 days.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All farmers are eligible limited to target 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:14.560632+00:00",
+            "scheme_id": "TN_ODk5",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTg=",
+        "scheme_name": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTg=",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTg=",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "3% of the interest on term loan.",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "On quarterly basis through the respective financial institutions.",
+            "introduced_on": null,
+            "description": "Anywhere in the State",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:17.814663+00:00",
+            "scheme_id": "TN_MTg=",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTQ2MQ==",
+        "scheme_name": "Integrated Pest Management Demonstration cum Training",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Integrated Pest Management Demonstration cum Training",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs.17000/- for 30 Farmers",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Grants",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "A lumpsum provision of Rs.17,000 is allowed towards Demonstration of 40 Ha. each and Training per Farmers Field School through cluster approach.",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:21.059516+00:00",
+            "scheme_id": "TN_MTQ2MQ==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Grants",
+                "source_field": "benefit_type",
+                "evidence": "Grants",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_OA==",
+        "scheme_name": "Stamp duty exemption on mortgaged and pledged documents",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=OA==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=OA==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Stamp duty exemption on mortgaged and pledged documents",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Quantum of incentives-100%",
+            "beneficiaries": "Manufacturers",
+            "benefit_type": "Incentives",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "1.For issue of Eligibility Certificate (EC) Within three months from the date of commencement of production or date of power connection,whichever is later.\n\n2. For submission of subsidy claims The first claim should be preferred within 30 days from the date of issue of EC.Subsequent claims should be submitted once in six months i.e. the bills raised by Tamil Nadu Generation and Distribution Corporation Limited from January to June should be preferred before August 31st of the year and from July to December before 28th of February of the succeeding year.",
+            "introduced_on": null,
+            "description": "Any where in the state",
+            "scheme_type": "Download",
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:24.322502+00:00",
+            "scheme_id": "TN_OA==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "attachment_requires_verification",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Manufacturers",
+                "source_field": "beneficiaries",
+                "evidence": "Manufacturers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Incentives",
+                "source_field": "benefit_type",
+                "evidence": "Incentives",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_MTU0NA==",
+        "scheme_name": "Distribution of Gypsum - Oil Seeds",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU0NA==",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU0NA==",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Distribution of Gypsum - Oil Seeds",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "50% of the cost of material plus transport limited to Rs. 750/- per ha whichever is less.",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:27.668229+00:00",
+            "scheme_id": "TN_MTU0NA==",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    },
+    {
+        "scheme_id": "TN_OTAw",
+        "scheme_name": "Production of Certified Seeds of Maize",
+        "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+        "scheme_properties": {
+            "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+            "department": "Agriculture - Farmers Welfare Department",
+            "district": null,
+            "organisation_name": "Department",
+            "scheme_details": null,
+            "scheme_name": "Production of Certified Seeds of Maize",
+            "associated_scheme": null,
+            "sponsored_by": "State",
+            "funding_pattern": "Rs.1000/- per Quintal",
+            "beneficiaries": "Farmers",
+            "benefit_type": "Subsidy",
+            "income": null,
+            "age_from": null,
+            "age_to": null,
+            "community": null,
+            "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+            "introduced_on": null,
+            "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+            "scheme_type": null,
+            "uploaded_file": null,
+            "scraped_at": "2026-12-22T03:20:30.920285+00:00",
+            "scheme_id": "TN_OTAw",
+            "quality_flags": [
+                "district_not_structured",
+                "introduction_date_unknown",
+                "department_classification_unverified",
+                "current_scheme_status_unverified"
+            ]
+        },
+        "relationships": [
+            {
+                "relationship_type": "LISTED_UNDER",
+                "target_label": "Department",
+                "target_name": "Agriculture - Farmers Welfare Department",
+                "source_field": "department",
+                "evidence": "Agriculture - Farmers Welfare Department",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "TARGETS",
+                "target_label": "Beneficiary",
+                "target_name": "Farmers",
+                "source_field": "beneficiaries",
+                "evidence": "Farmers",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            },
+            {
+                "relationship_type": "HAS_BENEFIT",
+                "target_label": "BenefitType",
+                "target_name": "Subsidy",
+                "source_field": "benefit_type",
+                "evidence": "Subsidy",
+                "context": null,
+                "extraction_method": "deterministic",
+                "validation_status": "pending_validation"
+            }
+        ]
+    }
+]

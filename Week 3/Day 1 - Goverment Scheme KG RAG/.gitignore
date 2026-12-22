@@ -1,0 +1,20 @@
+
+
+# TN Scheme AI security and temporary files
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+venv312/
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+*.log
+backup_*/
+app_before_render_fix_*.py
+Neo4j-*.txt
+.streamlit/secrets.toml
+data/extraction_checkpoint.json
+*.tmp

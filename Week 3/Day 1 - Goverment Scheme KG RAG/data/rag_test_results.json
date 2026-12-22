@@ -1,0 +1,2343 @@
+[
+    {
+        "question": "What government schemes are available for maize farmers in Coimbatore?",
+        "query_understanding": {
+            "entities": [
+                {
+                    "label": "Crop",
+                    "name": "Maize"
+                },
+                {
+                    "label": "District",
+                    "name": "Coimbatore"
+                },
+                {
+                    "label": "Beneficiary",
+                    "name": "Farmers"
+                }
+            ],
+            "intent": "scheme_discovery"
+        },
+        "query_warning": null,
+        "vector_results": [
+            {
+                "scheme_id": "TN_OTAw",
+                "scheme_name": "Production of Certified Seeds of Maize",
+                "score": 0.8442944288253784
+            },
+            {
+                "scheme_id": "TN_MTQyMw==",
+                "scheme_name": "Distribution of Certified Seeds of maize",
+                "score": 0.834672749042511
+            },
+            {
+                "scheme_id": "TN_MTU2Ng==",
+                "scheme_name": "Training to Farmers",
+                "score": 0.8201876878738403
+            },
+            {
+                "scheme_id": "TN_ODIy",
+                "scheme_name": "Distribution of Minikits at free of cost",
+                "score": 0.8117008209228516
+            },
+            {
+                "scheme_id": "TN_MTE0Mw==",
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "score": 0.7988764643669128
+            },
+            {
+                "scheme_id": "TN_MTQxMg==",
+                "scheme_name": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+                "score": 0.7919931411743164
+            },
+            {
+                "scheme_id": "TN_MTM5OQ==",
+                "scheme_name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+                "score": 0.7840834259986877
+            },
+            {
+                "scheme_id": "TN_MTE3",
+                "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+                "score": 0.7773573398590088
+            },
+            {
+                "scheme_id": "TN_MzE=",
+                "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                "score": 0.7764268517494202
+            },
+            {
+                "scheme_id": "TN_MTQyMQ==",
+                "scheme_name": "Production of Certified Seeds",
+                "score": 0.774496853351593
+            }
+        ],
+        "graph_results": [
+            {
+                "scheme_id": "TN_MTE0Mw==",
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTQyMw==",
+                "scheme_name": "Distribution of Certified Seeds of maize",
+                "score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTU2Ng==",
+                "scheme_name": "Training to Farmers",
+                "score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_ODIy",
+                "scheme_name": "Distribution of Minikits at free of cost",
+                "score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_OTAw",
+                "scheme_name": "Production of Certified Seeds of Maize",
+                "score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTQxMg==",
+                "scheme_name": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+                "score": 4.5,
+                "matched_entities": [
+                    "Maize",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA0NA==",
+                "scheme_name": "Farmers Training",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA1OQ==",
+                "scheme_name": "Training of Farmers on Pulses Production Technologies",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA5Mw==",
+                "scheme_name": "Farmers Interest Group (FIG)",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTE3",
+                "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            }
+        ],
+        "fused_results": [
+            {
+                "scheme_id": "TN_MTQyMw==",
+                "scheme_name": "Distribution of Certified Seeds of maize",
+                "rrf_score": 0.03225806451612903,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 2,
+                "vector_score": 0.834672749042511,
+                "graph_rank": 2,
+                "graph_score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTE0Mw==",
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "rrf_score": 0.03177805800756621,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 5,
+                "vector_score": 0.7988764643669128,
+                "graph_rank": 1,
+                "graph_score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_OTAw",
+                "scheme_name": "Production of Certified Seeds of Maize",
+                "rrf_score": 0.03177805800756621,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 1,
+                "vector_score": 0.8442944288253784,
+                "graph_rank": 5,
+                "graph_score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTU2Ng==",
+                "scheme_name": "Training to Farmers",
+                "rrf_score": 0.031746031746031744,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 3,
+                "vector_score": 0.8201876878738403,
+                "graph_rank": 3,
+                "graph_score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_ODIy",
+                "scheme_name": "Distribution of Minikits at free of cost",
+                "rrf_score": 0.03125,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 4,
+                "vector_score": 0.8117008209228516,
+                "graph_rank": 4,
+                "graph_score": 7.5,
+                "matched_entities": [
+                    "Maize",
+                    "Coimbatore",
+                    "Farmers"
+                ]
+            }
+        ],
+        "contexts": [
+            {
+                "citation_id": "S1",
+                "scheme_id": "TN_MTQyMw==",
+                "scheme_name": "Distribution of Certified Seeds of maize",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Subsidy",
+                "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "funding_pattern": "50% of the cost of the seed subject to a maximum of Rs.1200/-per Quintal whichever is less",
+                "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTQyMw==",
+                    "scheme_name": "Distribution of Certified Seeds of maize",
+                    "rrf_score": 0.03225806451612903,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 2,
+                    "vector_score": 0.834672749042511,
+                    "graph_rank": 2,
+                    "graph_score": 7.5,
+                    "matched_entities": [
+                        "Maize",
+                        "Coimbatore",
+                        "Farmers"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S2",
+                "scheme_id": "TN_MTE0Mw==",
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Grants",
+                "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "funding_pattern": "Rs.4000/-per demonstration of 1 ha. each",
+                "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTE0Mw==",
+                    "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                    "rrf_score": 0.03177805800756621,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 5,
+                    "vector_score": 0.7988764643669128,
+                    "graph_rank": 1,
+                    "graph_score": 7.5,
+                    "matched_entities": [
+                        "Maize",
+                        "Coimbatore",
+                        "Farmers"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S3",
+                "scheme_id": "TN_OTAw",
+                "scheme_name": "Production of Certified Seeds of Maize",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Subsidy",
+                "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "funding_pattern": "Rs.1000/- per Quintal",
+                "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_OTAw",
+                    "scheme_name": "Production of Certified Seeds of Maize",
+                    "rrf_score": 0.03177805800756621,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 1,
+                    "vector_score": 0.8442944288253784,
+                    "graph_rank": 5,
+                    "graph_score": 7.5,
+                    "matched_entities": [
+                        "Maize",
+                        "Coimbatore",
+                        "Farmers"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S4",
+                "scheme_id": "TN_MTU2Ng==",
+                "scheme_name": "Training to Farmers",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Grants",
+                "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "funding_pattern": "Rs.300 per farmer for 2 days.",
+                "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTU2Ng==",
+                    "scheme_name": "Training to Farmers",
+                    "rrf_score": 0.031746031746031744,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 3,
+                    "vector_score": 0.8201876878738403,
+                    "graph_rank": 3,
+                    "graph_score": 7.5,
+                    "matched_entities": [
+                        "Maize",
+                        "Coimbatore",
+                        "Farmers"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S5",
+                "scheme_id": "TN_ODIy",
+                "scheme_name": "Distribution of Minikits at free of cost",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Grants",
+                "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "funding_pattern": "100%",
+                "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_ODIy",
+                    "scheme_name": "Distribution of Minikits at free of cost",
+                    "rrf_score": 0.03125,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 4,
+                    "vector_score": 0.8117008209228516,
+                    "graph_rank": 4,
+                    "graph_score": 7.5,
+                    "matched_entities": [
+                        "Maize",
+                        "Coimbatore",
+                        "Farmers"
+                    ]
+                }
+            }
+        ],
+        "timings": {
+            "query_preparation": 2.696,
+            "hybrid_retrieval": 0.456,
+            "answer_generation": 4.954,
+            "total": 8.106
+        },
+        "answer": "- கோயம்புத்தூர் மாவட்டத்தில் மக்காச்சோளம் பயிரிடும் விவசாயிகளுக்காக ஆதாரத்தில் குறிப்பிடப்பட்டுள்ள திட்டங்கள்: “Distribution of Certified Seeds of maize”, “Organizing Block Demonstration through Department and also through TNAU”, “Production of Certified Seeds of Maize”, “Training to Farmers” மற்றும் “Distribution of Minikits at free of cost”. [1] [2] [3] [4] [5]\n- “Distribution of Certified Seeds of maize” திட்டத்தில் விதைச் செலவில் 50% மானியம் வழங்கப்படும்; அதிகபட்சம் குவிண்டாலுக்கு ரூ.1,200, இவற்றில் குறைவான தொகையே வழங்கப்படும். [1]\n- “Organizing Block Demonstration through Department and also through TNAU” திட்டத்தில், தலா 1 ஹெக்டேர் அளவிலான ஒவ்வொரு செயல்விளக்கத்திற்கும் ரூ.4,000 நிதி உதவி குறிப்பிடப்பட்டுள்ளது. [2]\n- “Production of Certified Seeds of Maize” திட்டத்தில் குவிண்டாலுக்கு ரூ.1,000 மானியம் குறிப்பிடப்பட்டுள்ளது. [3]\n- “Training to Farmers” திட்டத்தில், ஒரு விவசாயிக்கு 2 நாட்களுக்கு ரூ.300 வழங்கப்படும் எனக் குறிப்பிடப்பட்டுள்ளது. [4]\n- “Distribution of Minikits at free of cost” திட்டத்தின் நிதி முறை 100% எனக் குறிப்பிடப்பட்டுள்ளது. [5]\n- இந்தத் திட்டங்களின் விளக்கத்தில் கோயம்புத்தூரில் மக்காச்சோளம் பயிரிடும் விவசாயிகள் தகுதியுடையவர்கள் எனக் கூறப்பட்டுள்ளது. சிறு/குறு விவசாயிகளுக்கு முன்னுரிமை; SC/ST விவசாயிகளுக்கு 24% ஒதுக்கீடு உறுதி; பெண் விவசாயிகள்/பெண்கள் குழுக்களுக்கு 20% ஒதுக்கீடு எனவும் குறிப்பிடப்பட்டுள்ளது. [1] [2] [3] [4] [5]\n- விண்ணப்பத்தை கிராம நிலை Assistant Agricultural Officer, வட்டார நிலை Agricultural Officer/Deputy Agricultural Officer அல்லது Assistant Director of Agriculture, மாவட்ட நிலை Joint Director of Agriculture ஆகியோரிடம் சமர்ப்பிக்கலாம் என ஆதாரம் குறிப்பிடுகிறது. [1] [2] [3] [4] [5]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+        "claims": [
+            {
+                "text": "கோயம்புத்தூர் மாவட்டத்தில் மக்காச்சோளம் பயிரிடும் விவசாயிகளுக்காக ஆதாரத்தில் குறிப்பிடப்பட்டுள்ள திட்டங்கள்: “Distribution of Certified Seeds of maize”, “Organizing Block Demonstration through Department and also through TNAU”, “Production of Certified Seeds of Maize”, “Training to Farmers” மற்றும் “Distribution of Minikits at free of cost”.",
+                "citations": [
+                    {
+                        "evidence_id": "S1_E01",
+                        "scheme_id": "TN_MTQyMw==",
+                        "scheme_name": "Distribution of Certified Seeds of maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+                        "source_field": "scheme_name",
+                        "text": "Distribution of Certified Seeds of maize"
+                    },
+                    {
+                        "evidence_id": "S1_E05",
+                        "scheme_id": "TN_MTQyMw==",
+                        "scheme_name": "Distribution of Certified Seeds of maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+                        "source_field": "description",
+                        "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+                    },
+                    {
+                        "evidence_id": "S2_E01",
+                        "scheme_id": "TN_MTE0Mw==",
+                        "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+                        "source_field": "scheme_name",
+                        "text": "Organizing Block Demonstration through Department and also through TNAU"
+                    },
+                    {
+                        "evidence_id": "S3_E01",
+                        "scheme_id": "TN_OTAw",
+                        "scheme_name": "Production of Certified Seeds of Maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+                        "source_field": "scheme_name",
+                        "text": "Production of Certified Seeds of Maize"
+                    },
+                    {
+                        "evidence_id": "S4_E01",
+                        "scheme_id": "TN_MTU2Ng==",
+                        "scheme_name": "Training to Farmers",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                        "source_field": "scheme_name",
+                        "text": "Training to Farmers"
+                    },
+                    {
+                        "evidence_id": "S5_E01",
+                        "scheme_id": "TN_ODIy",
+                        "scheme_name": "Distribution of Minikits at free of cost",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+                        "source_field": "scheme_name",
+                        "text": "Distribution of Minikits at free of cost"
+                    }
+                ]
+            },
+            {
+                "text": "“Distribution of Certified Seeds of maize” திட்டத்தில் விதைச் செலவில் 50% மானியம் வழங்கப்படும்; அதிகபட்சம் குவிண்டாலுக்கு ரூ.1,200, இவற்றில் குறைவான தொகையே வழங்கப்படும்.",
+                "citations": [
+                    {
+                        "evidence_id": "S1_E06",
+                        "scheme_id": "TN_MTQyMw==",
+                        "scheme_name": "Distribution of Certified Seeds of maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+                        "source_field": "funding_pattern",
+                        "text": "50% of the cost of the seed subject to a maximum of Rs.1200/-per Quintal whichever is less"
+                    }
+                ]
+            },
+            {
+                "text": "“Organizing Block Demonstration through Department and also through TNAU” திட்டத்தில், தலா 1 ஹெக்டேர் அளவிலான ஒவ்வொரு செயல்விளக்கத்திற்கும் ரூ.4,000 நிதி உதவி குறிப்பிடப்பட்டுள்ளது.",
+                "citations": [
+                    {
+                        "evidence_id": "S2_E06",
+                        "scheme_id": "TN_MTE0Mw==",
+                        "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+                        "source_field": "funding_pattern",
+                        "text": "Rs.4000/-per demonstration of 1 ha. each"
+                    }
+                ]
+            },
+            {
+                "text": "“Production of Certified Seeds of Maize” திட்டத்தில் குவிண்டாலுக்கு ரூ.1,000 மானியம் குறிப்பிடப்பட்டுள்ளது.",
+                "citations": [
+                    {
+                        "evidence_id": "S3_E06",
+                        "scheme_id": "TN_OTAw",
+                        "scheme_name": "Production of Certified Seeds of Maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+                        "source_field": "funding_pattern",
+                        "text": "Rs.1000/- per Quintal"
+                    }
+                ]
+            },
+            {
+                "text": "“Training to Farmers” திட்டத்தில், ஒரு விவசாயிக்கு 2 நாட்களுக்கு ரூ.300 வழங்கப்படும் எனக் குறிப்பிடப்பட்டுள்ளது.",
+                "citations": [
+                    {
+                        "evidence_id": "S4_E06",
+                        "scheme_id": "TN_MTU2Ng==",
+                        "scheme_name": "Training to Farmers",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                        "source_field": "funding_pattern",
+                        "text": "Rs.300 per farmer for 2 days."
+                    }
+                ]
+            },
+            {
+                "text": "“Distribution of Minikits at free of cost” திட்டத்தின் நிதி முறை 100% எனக் குறிப்பிடப்பட்டுள்ளது.",
+                "citations": [
+                    {
+                        "evidence_id": "S5_E06",
+                        "scheme_id": "TN_ODIy",
+                        "scheme_name": "Distribution of Minikits at free of cost",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+                        "source_field": "funding_pattern",
+                        "text": "100%"
+                    }
+                ]
+            },
+            {
+                "text": "இந்தத் திட்டங்களின் விளக்கத்தில் கோயம்புத்தூரில் மக்காச்சோளம் பயிரிடும் விவசாயிகள் தகுதியுடையவர்கள் எனக் கூறப்பட்டுள்ளது. சிறு/குறு விவசாயிகளுக்கு முன்னுரிமை; SC/ST விவசாயிகளுக்கு 24% ஒதுக்கீடு உறுதி; பெண் விவசாயிகள்/பெண்கள் குழுக்களுக்கு 20% ஒதுக்கீடு எனவும் குறிப்பிடப்பட்டுள்ளது.",
+                "citations": [
+                    {
+                        "evidence_id": "S1_E05",
+                        "scheme_id": "TN_MTQyMw==",
+                        "scheme_name": "Distribution of Certified Seeds of maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+                        "source_field": "description",
+                        "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+                    },
+                    {
+                        "evidence_id": "S2_E05",
+                        "scheme_id": "TN_MTE0Mw==",
+                        "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+                        "source_field": "description",
+                        "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+                    },
+                    {
+                        "evidence_id": "S3_E05",
+                        "scheme_id": "TN_OTAw",
+                        "scheme_name": "Production of Certified Seeds of Maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+                        "source_field": "description",
+                        "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+                    },
+                    {
+                        "evidence_id": "S4_E05",
+                        "scheme_id": "TN_MTU2Ng==",
+                        "scheme_name": "Training to Farmers",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                        "source_field": "description",
+                        "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+                    },
+                    {
+                        "evidence_id": "S5_E05",
+                        "scheme_id": "TN_ODIy",
+                        "scheme_name": "Distribution of Minikits at free of cost",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+                        "source_field": "description",
+                        "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+                    }
+                ]
+            },
+            {
+                "text": "விண்ணப்பத்தை கிராம நிலை Assistant Agricultural Officer, வட்டார நிலை Agricultural Officer/Deputy Agricultural Officer அல்லது Assistant Director of Agriculture, மாவட்ட நிலை Joint Director of Agriculture ஆகியோரிடம் சமர்ப்பிக்கலாம் என ஆதாரம் குறிப்பிடுகிறது.",
+                "citations": [
+                    {
+                        "evidence_id": "S1_E07",
+                        "scheme_id": "TN_MTQyMw==",
+                        "scheme_name": "Distribution of Certified Seeds of maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+                        "source_field": "application_process",
+                        "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+                    },
+                    {
+                        "evidence_id": "S2_E07",
+                        "scheme_id": "TN_MTE0Mw==",
+                        "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+                        "source_field": "application_process",
+                        "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+                    },
+                    {
+                        "evidence_id": "S3_E07",
+                        "scheme_id": "TN_OTAw",
+                        "scheme_name": "Production of Certified Seeds of Maize",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+                        "source_field": "application_process",
+                        "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+                    },
+                    {
+                        "evidence_id": "S4_E07",
+                        "scheme_id": "TN_MTU2Ng==",
+                        "scheme_name": "Training to Farmers",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                        "source_field": "application_process",
+                        "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+                    },
+                    {
+                        "evidence_id": "S5_E07",
+                        "scheme_id": "TN_ODIy",
+                        "scheme_name": "Distribution of Minikits at free of cost",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+                        "source_field": "application_process",
+                        "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+                    }
+                ]
+            }
+        ],
+        "sources": [
+            {
+                "number": 1,
+                "scheme_name": "Distribution of Certified Seeds of maize",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw=="
+            },
+            {
+                "number": 2,
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw=="
+            },
+            {
+                "number": 3,
+                "scheme_name": "Production of Certified Seeds of Maize",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw"
+            },
+            {
+                "number": 4,
+                "scheme_name": "Training to Farmers",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng=="
+            },
+            {
+                "number": 5,
+                "scheme_name": "Distribution of Minikits at free of cost",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy"
+            }
+        ],
+        "rejected_claims": [],
+        "insufficient_information": false
+    },
+    {
+        "question": "How can a farmer apply for the Training to Farmers scheme?",
+        "query_understanding": {
+            "entities": [
+                {
+                    "label": "Beneficiary",
+                    "name": "Farmers"
+                },
+                {
+                    "label": "Scheme",
+                    "name": "Training To Farmers"
+                }
+            ],
+            "intent": "application"
+        },
+        "query_warning": null,
+        "vector_results": [
+            {
+                "scheme_id": "TN_MTU2Ng==",
+                "scheme_name": "Training to Farmers",
+                "score": 0.8465741872787476
+            },
+            {
+                "scheme_id": "TN_MTA0NA==",
+                "scheme_name": "Farmers Training",
+                "score": 0.8293908834457397
+            },
+            {
+                "scheme_id": "TN_MTA1OQ==",
+                "scheme_name": "Training of Farmers on Pulses Production Technologies",
+                "score": 0.8032194972038269
+            },
+            {
+                "scheme_id": "TN_MzE=",
+                "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                "score": 0.7953659296035767
+            },
+            {
+                "scheme_id": "TN_MTM5OQ==",
+                "scheme_name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+                "score": 0.7833011150360107
+            },
+            {
+                "scheme_id": "TN_MTQ2MQ==",
+                "scheme_name": "Integrated Pest Management Demonstration cum Training",
+                "score": 0.7830864191055298
+            },
+            {
+                "scheme_id": "TN_MTQ1Mg==",
+                "scheme_name": "Production of Foundation Seeds",
+                "score": 0.7646476626396179
+            },
+            {
+                "scheme_id": "TN_OTAw",
+                "scheme_name": "Production of Certified Seeds of Maize",
+                "score": 0.7615810632705688
+            },
+            {
+                "scheme_id": "TN_MTE0Mw==",
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "score": 0.76108717918396
+            },
+            {
+                "scheme_id": "TN_ODk5",
+                "scheme_name": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+                "score": 0.7585712671279907
+            }
+        ],
+        "graph_results": [
+            {
+                "scheme_id": "TN_MTU2Ng==",
+                "scheme_name": "Training to Farmers",
+                "score": 7.5,
+                "matched_entities": [
+                    "Farmers",
+                    "Training To Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA0NA==",
+                "scheme_name": "Farmers Training",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA1OQ==",
+                "scheme_name": "Training of Farmers on Pulses Production Technologies",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA5Mw==",
+                "scheme_name": "Farmers Interest Group (FIG)",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTE0Mw==",
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTE3",
+                "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTE4",
+                "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTI1NA==",
+                "scheme_name": "Micro Nutrient spray",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTI4MA==",
+                "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTIyOA==",
+                "scheme_name": "Organizing Block Demonstration",
+                "score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            }
+        ],
+        "fused_results": [
+            {
+                "scheme_id": "TN_MTU2Ng==",
+                "scheme_name": "Training to Farmers",
+                "rrf_score": 0.03278688524590164,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 1,
+                "vector_score": 0.8465741872787476,
+                "graph_rank": 1,
+                "graph_score": 7.5,
+                "matched_entities": [
+                    "Farmers",
+                    "Training To Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA0NA==",
+                "scheme_name": "Farmers Training",
+                "rrf_score": 0.03225806451612903,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 2,
+                "vector_score": 0.8293908834457397,
+                "graph_rank": 2,
+                "graph_score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA1OQ==",
+                "scheme_name": "Training of Farmers on Pulses Production Technologies",
+                "rrf_score": 0.031746031746031744,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 3,
+                "vector_score": 0.8032194972038269,
+                "graph_rank": 3,
+                "graph_score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTE0Mw==",
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "rrf_score": 0.029877369007803793,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 9,
+                "vector_score": 0.76108717918396,
+                "graph_rank": 5,
+                "graph_score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTA5Mw==",
+                "scheme_name": "Farmers Interest Group (FIG)",
+                "rrf_score": 0.015625,
+                "retrieval_methods": [
+                    "graph"
+                ],
+                "graph_rank": 4,
+                "graph_score": 1.5,
+                "matched_entities": [
+                    "Farmers"
+                ]
+            }
+        ],
+        "contexts": [
+            {
+                "citation_id": "S1",
+                "scheme_id": "TN_MTU2Ng==",
+                "scheme_name": "Training to Farmers",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Grants",
+                "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "funding_pattern": "Rs.300 per farmer for 2 days.",
+                "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTU2Ng==",
+                    "scheme_name": "Training to Farmers",
+                    "rrf_score": 0.03278688524590164,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 1,
+                    "vector_score": 0.8465741872787476,
+                    "graph_rank": 1,
+                    "graph_score": 7.5,
+                    "matched_entities": [
+                        "Farmers",
+                        "Training To Farmers"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S2",
+                "scheme_id": "TN_MTA0NA==",
+                "scheme_name": "Farmers Training",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Grants",
+                "description": "50 farmers / Agricultural labourers will be trained in a cluster with the financial assistance of Rs.5000/- per training.",
+                "funding_pattern": "Rs.5000/-",
+                "application_process": "The application is to be submitted to: Assistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTA0NA==",
+                    "scheme_name": "Farmers Training",
+                    "rrf_score": 0.03225806451612903,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 2,
+                    "vector_score": 0.8293908834457397,
+                    "graph_rank": 2,
+                    "graph_score": 1.5,
+                    "matched_entities": [
+                        "Farmers"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S3",
+                "scheme_id": "TN_MTA1OQ==",
+                "scheme_name": "Training of Farmers on Pulses Production Technologies",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Grants",
+                "description": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.\n\nSC/ST 24%, Farm Women 20%",
+                "funding_pattern": "A provision of Rs.15000 per batch of 50 farmers",
+                "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTA1OQ==",
+                    "scheme_name": "Training of Farmers on Pulses Production Technologies",
+                    "rrf_score": 0.031746031746031744,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 3,
+                    "vector_score": 0.8032194972038269,
+                    "graph_rank": 3,
+                    "graph_score": 1.5,
+                    "matched_entities": [
+                        "Farmers"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S4",
+                "scheme_id": "TN_MTE0Mw==",
+                "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Grants",
+                "description": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "funding_pattern": "Rs.4000/-per demonstration of 1 ha. each",
+                "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTE0Mw==",
+                    "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+                    "rrf_score": 0.029877369007803793,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 9,
+                    "vector_score": 0.76108717918396,
+                    "graph_rank": 5,
+                    "graph_score": 1.5,
+                    "matched_entities": [
+                        "Farmers"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S5",
+                "scheme_id": "TN_MTA5Mw==",
+                "scheme_name": "Farmers Interest Group (FIG)",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Grants",
+                "description": "15 farmers per group) for Agricultural crops. An assistance of Rs.5000 per group towards purchase of office equipments, purchase of technical bulletins and setting up of Library - Training and acquisition of skills by farmer Members @ Rs.4000/- per group,issue of ID cards @ Rs.400/- per group and for district level meeting @Rs.20,000/- per meeting",
+                "funding_pattern": "Rs. 400 /- to Rs. 20,000/-",
+                "application_process": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTA5Mw==",
+                    "scheme_name": "Farmers Interest Group (FIG)",
+                    "rrf_score": 0.015625,
+                    "retrieval_methods": [
+                        "graph"
+                    ],
+                    "graph_rank": 4,
+                    "graph_score": 1.5,
+                    "matched_entities": [
+                        "Farmers"
+                    ]
+                }
+            }
+        ],
+        "timings": {
+            "query_preparation": 0.741,
+            "hybrid_retrieval": 0.19,
+            "answer_generation": 2.039,
+            "total": 2.97
+        },
+        "answer": "- For the Training to Farmers scheme, the application is to be submitted to an Assistant Agricultural Officer at the village level, an Agricultural Officer or Deputy Agricultural Officer at the block level, the Assistant Director of Agriculture at the block level, or the Joint Director of Agriculture at the district level. [1]\n- The supplied information does not specify application forms, required documents, or a deadline. [1]\n\nSome requested information could not be confirmed from the available scheme documents.\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+        "claims": [
+            {
+                "text": "For the Training to Farmers scheme, the application is to be submitted to an Assistant Agricultural Officer at the village level, an Agricultural Officer or Deputy Agricultural Officer at the block level, the Assistant Director of Agriculture at the block level, or the Joint Director of Agriculture at the district level.",
+                "citations": [
+                    {
+                        "evidence_id": "S1_E07",
+                        "scheme_id": "TN_MTU2Ng==",
+                        "scheme_name": "Training to Farmers",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                        "source_field": "application_process",
+                        "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+                    }
+                ]
+            },
+            {
+                "text": "The supplied information does not specify application forms, required documents, or a deadline.",
+                "citations": [
+                    {
+                        "evidence_id": "S1_E07",
+                        "scheme_id": "TN_MTU2Ng==",
+                        "scheme_name": "Training to Farmers",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                        "source_field": "application_process",
+                        "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+                    }
+                ]
+            }
+        ],
+        "sources": [
+            {
+                "number": 1,
+                "scheme_name": "Training to Farmers",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng=="
+            }
+        ],
+        "rejected_claims": [],
+        "insufficient_information": true
+    },
+    {
+        "question": "Are there any schemes to reduce electricity expenses for small manufacturers?",
+        "query_understanding": {
+            "entities": [
+                {
+                    "label": "Beneficiary",
+                    "name": "Small Manufacturers"
+                },
+                {
+                    "label": "Sector",
+                    "name": "Manufacturing"
+                },
+                {
+                    "label": "BenefitType",
+                    "name": "Electricity Expense Reduction"
+                }
+            ],
+            "intent": "scheme_discovery"
+        },
+        "query_warning": null,
+        "vector_results": [
+            {
+                "scheme_id": "TN_MTM=",
+                "scheme_name": "Low Tension power tariff subsidy",
+                "score": 0.7201589345932007
+            },
+            {
+                "scheme_id": "TN_Mjg=",
+                "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                "score": 0.7143259644508362
+            },
+            {
+                "scheme_id": "TN_MTY3",
+                "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                "score": 0.7129806876182556
+            },
+            {
+                "scheme_id": "TN_Nw==",
+                "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                "score": 0.6976680159568787
+            },
+            {
+                "scheme_id": "TN_MTU=",
+                "scheme_name": "Generator subsidy",
+                "score": 0.6947934627532959
+            },
+            {
+                "scheme_id": "TN_MzE=",
+                "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                "score": 0.6942127346992493
+            },
+            {
+                "scheme_id": "TN_OA==",
+                "scheme_name": "Stamp duty exemption on mortgaged and pledged documents",
+                "score": 0.6933335065841675
+            },
+            {
+                "scheme_id": "TN_MTQ=",
+                "scheme_name": "Special capital subsidy for thrust sector enterprises",
+                "score": 0.6866852045059204
+            },
+            {
+                "scheme_id": "TN_MzM=",
+                "scheme_name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+                "score": 0.6842606067657471
+            },
+            {
+                "scheme_id": "TN_MTY2",
+                "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+                "score": 0.6836804747581482
+            }
+        ],
+        "graph_results": [
+            {
+                "scheme_id": "TN_MzE=",
+                "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                "score": 3.0,
+                "matched_entities": [
+                    "Manufacturing"
+                ]
+            }
+        ],
+        "fused_results": [
+            {
+                "scheme_id": "TN_MzE=",
+                "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                "rrf_score": 0.031544957774465976,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 6,
+                "vector_score": 0.6942127346992493,
+                "graph_rank": 1,
+                "graph_score": 3.0,
+                "matched_entities": [
+                    "Manufacturing"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTM=",
+                "scheme_name": "Low Tension power tariff subsidy",
+                "rrf_score": 0.01639344262295082,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 1,
+                "vector_score": 0.7201589345932007
+            },
+            {
+                "scheme_id": "TN_Mjg=",
+                "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                "rrf_score": 0.016129032258064516,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 2,
+                "vector_score": 0.7143259644508362
+            },
+            {
+                "scheme_id": "TN_MTY3",
+                "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                "rrf_score": 0.015873015873015872,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 3,
+                "vector_score": 0.7129806876182556
+            },
+            {
+                "scheme_id": "TN_Nw==",
+                "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                "rrf_score": 0.015625,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 4,
+                "vector_score": 0.6976680159568787
+            }
+        ],
+        "contexts": [
+            {
+                "citation_id": "S1",
+                "scheme_id": "TN_MzE=",
+                "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MzE=",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Incentives",
+                "description": "Skill Development training Schemes for the benefit of educated unemployed youth and Skill Upgradation training Schemes for upgrading skills of existing employees of Micro, Small and Medium Manufacturing Enterprises.\n\nAnywhere in the State",
+                "funding_pattern": "Reimburseme nt upto 50% of the tuition fees",
+                "application_process": "Not applicable.",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MzE=",
+                    "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                    "rrf_score": 0.031544957774465976,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 6,
+                    "vector_score": 0.6942127346992493,
+                    "graph_rank": 1,
+                    "graph_score": 3.0,
+                    "matched_entities": [
+                        "Manufacturing"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S2",
+                "scheme_id": "TN_MTM=",
+                "scheme_name": "Low Tension power tariff subsidy",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Subsidy",
+                "description": "251 industrially backward blocks as listed in Annexure I and Industrial Estates promoted by the Government and Agencies like SIPCOT, TANSIDCO (excluding industrial estates located within the radius of 50 kms from Chennai City Centre)\n\nAll 385 blocks in the State for Agro based enterprises",
+                "funding_pattern": "20% on power consumption charges for 36 months from Date of Commence -ment of Production or date of power connection whichever is later.",
+                "application_process": "1.For issue of Eligibility Certificate (EC) Within three months from the date of commencement of production or date of power connection, whichever is later. 2. For submission of subsidy claims The first claim should be preferred within 30 days from the date of issue of EC. Subsequent claims should be submitted once in six months i.e. the bills raised by TNEB from January to June should be preferred before August 31st of the year and from July to December before 28th of February of the succeeding year",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTM=",
+                    "scheme_name": "Low Tension power tariff subsidy",
+                    "rrf_score": 0.01639344262295082,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 1,
+                    "vector_score": 0.7201589345932007
+                }
+            },
+            {
+                "citation_id": "S3",
+                "scheme_id": "TN_Mjg=",
+                "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjg=",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Subsidy",
+                "description": "Anywhere in the State",
+                "funding_pattern": "50% of the project cost",
+                "application_process": "Not applicable",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_Mjg=",
+                    "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                    "rrf_score": 0.016129032258064516,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 2,
+                    "vector_score": 0.7143259644508362
+                }
+            },
+            {
+                "citation_id": "S4",
+                "scheme_id": "TN_MTY3",
+                "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY3",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Incentives",
+                "description": "All new / expansion schemes of SIPCOT Industrial Estates",
+                "funding_pattern": "Quantum of incentives 20% of the area",
+                "application_process": "To apply to SIPCOT",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTY3",
+                    "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                    "rrf_score": 0.015873015873015872,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 3,
+                    "vector_score": 0.7129806876182556
+                }
+            },
+            {
+                "citation_id": "S5",
+                "scheme_id": "TN_Nw==",
+                "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=Nw==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Incentives",
+                "description": "Industrial Estates developed by TANSIDCO or Govt.\n\n251 backward blocks as listed in Annexure I",
+                "funding_pattern": "50% of stamp duty and registration charges",
+                "application_process": "All new Micro and Small Enterprises",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_Nw==",
+                    "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                    "rrf_score": 0.015625,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 4,
+                    "vector_score": 0.6976680159568787
+                }
+            }
+        ],
+        "timings": {
+            "query_preparation": 1.027,
+            "hybrid_retrieval": 0.246,
+            "answer_generation": 2.777,
+            "total": 4.05
+        },
+        "answer": "- Yes. The Low Tension power tariff subsidy offers 20% of power-consumption charges for 36 months, starting from the later of the commencement of production or the date of power connection. [1]\n- The subsidy description covers enterprises in the listed 251 industrially backward blocks and Government-promoted industrial estates such as SIPCOT and TANSIDCO, excluding estates within 50 km of Chennai City Centre; it also covers agro-based enterprises in all 385 blocks. The source does not establish that every small manufacturer qualifies. [1]\n- For the Low Tension power tariff subsidy, the eligibility-certificate application is due within three months of the later of production commencement or power connection. The first subsidy claim is due within 30 days of the certificate; later claims are submitted every six months, by the stated deadlines. [1]\n- A related option is the Technology Development Fund for cleaner, energy-efficient or IT-enabled technologies for the Micro, Small & Medium Manufacturing Sector. It provides 50% of project cost and is described as available anywhere in the State; the evidence does not say it reimburses electricity bills directly. [2]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+        "claims": [
+            {
+                "text": "Yes. The Low Tension power tariff subsidy offers 20% of power-consumption charges for 36 months, starting from the later of the commencement of production or the date of power connection.",
+                "citations": [
+                    {
+                        "evidence_id": "S2_E01",
+                        "scheme_id": "TN_MTM=",
+                        "scheme_name": "Low Tension power tariff subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+                        "source_field": "scheme_name",
+                        "text": "Low Tension power tariff subsidy"
+                    },
+                    {
+                        "evidence_id": "S2_E06",
+                        "scheme_id": "TN_MTM=",
+                        "scheme_name": "Low Tension power tariff subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+                        "source_field": "funding_pattern",
+                        "text": "20% on power consumption charges for 36 months from Date of Commence -ment of Production or date of power connection whichever is later."
+                    }
+                ]
+            },
+            {
+                "text": "The subsidy description covers enterprises in the listed 251 industrially backward blocks and Government-promoted industrial estates such as SIPCOT and TANSIDCO, excluding estates within 50 km of Chennai City Centre; it also covers agro-based enterprises in all 385 blocks. The source does not establish that every small manufacturer qualifies.",
+                "citations": [
+                    {
+                        "evidence_id": "S2_E05",
+                        "scheme_id": "TN_MTM=",
+                        "scheme_name": "Low Tension power tariff subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+                        "source_field": "description",
+                        "text": "251 industrially backward blocks as listed in Annexure I and Industrial Estates promoted by the Government and Agencies like SIPCOT, TANSIDCO (excluding industrial estates located within the radius of 50 kms from Chennai City Centre)\n\nAll 385 blocks in the State for Agro based enterprises"
+                    },
+                    {
+                        "evidence_id": "S2_E03",
+                        "scheme_id": "TN_MTM=",
+                        "scheme_name": "Low Tension power tariff subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+                        "source_field": "beneficiaries",
+                        "text": "Manufacturers"
+                    }
+                ]
+            },
+            {
+                "text": "For the Low Tension power tariff subsidy, the eligibility-certificate application is due within three months of the later of production commencement or power connection. The first subsidy claim is due within 30 days of the certificate; later claims are submitted every six months, by the stated deadlines.",
+                "citations": [
+                    {
+                        "evidence_id": "S2_E07",
+                        "scheme_id": "TN_MTM=",
+                        "scheme_name": "Low Tension power tariff subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+                        "source_field": "application_process",
+                        "text": "1.For issue of Eligibility Certificate (EC) Within three months from the date of commencement of production or date of power connection, whichever is later. 2. For submission of subsidy claims The first claim should be preferred within 30 days from the date of issue of EC. Subsequent claims should be submitted once in six months i.e. the bills raised by TNEB from January to June should be preferred before August 31st of the year and from July to December before 28th of February of the succeeding year"
+                    }
+                ]
+            },
+            {
+                "text": "A related option is the Technology Development Fund for cleaner, energy-efficient or IT-enabled technologies for the Micro, Small & Medium Manufacturing Sector. It provides 50% of project cost and is described as available anywhere in the State; the evidence does not say it reimburses electricity bills directly.",
+                "citations": [
+                    {
+                        "evidence_id": "S3_E01",
+                        "scheme_id": "TN_Mjg=",
+                        "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjg=",
+                        "source_field": "scheme_name",
+                        "text": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+                    },
+                    {
+                        "evidence_id": "S3_E04",
+                        "scheme_id": "TN_Mjg=",
+                        "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjg=",
+                        "source_field": "benefit_type",
+                        "text": "Subsidy"
+                    },
+                    {
+                        "evidence_id": "S3_E05",
+                        "scheme_id": "TN_Mjg=",
+                        "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjg=",
+                        "source_field": "description",
+                        "text": "Anywhere in the State"
+                    },
+                    {
+                        "evidence_id": "S3_E06",
+                        "scheme_id": "TN_Mjg=",
+                        "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjg=",
+                        "source_field": "funding_pattern",
+                        "text": "50% of the project cost"
+                    }
+                ]
+            }
+        ],
+        "sources": [
+            {
+                "number": 1,
+                "scheme_name": "Low Tension power tariff subsidy",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM="
+            },
+            {
+                "number": 2,
+                "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mjg="
+            }
+        ],
+        "rejected_claims": [],
+        "insufficient_information": false
+    },
+    {
+        "question": "What is the government subsidy for buying a generator?",
+        "query_understanding": {
+            "entities": [
+                {
+                    "label": "BenefitType",
+                    "name": "Subsidy"
+                }
+            ],
+            "intent": "benefits"
+        },
+        "query_warning": null,
+        "vector_results": [
+            {
+                "scheme_id": "TN_MTU=",
+                "scheme_name": "Generator subsidy",
+                "score": 0.834517240524292
+            },
+            {
+                "scheme_id": "TN_MTM=",
+                "scheme_name": "Low Tension power tariff subsidy",
+                "score": 0.7155555486679077
+            },
+            {
+                "scheme_id": "TN_MTQ=",
+                "scheme_name": "Special capital subsidy for thrust sector enterprises",
+                "score": 0.7101528644561768
+            },
+            {
+                "scheme_id": "TN_MTQzNw==",
+                "scheme_name": "Distribution of manually operated Plant Protection Equipment",
+                "score": 0.7039046287536621
+            },
+            {
+                "scheme_id": "TN_MjE=",
+                "scheme_name": "Price Preference for Micro and Small Enterprises in Government purchases",
+                "score": 0.7023954391479492
+            },
+            {
+                "scheme_id": "TN_OA==",
+                "scheme_name": "Stamp duty exemption on mortgaged and pledged documents",
+                "score": 0.7007744908332825
+            },
+            {
+                "scheme_id": "TN_MTE4",
+                "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+                "score": 0.6946394443511963
+            },
+            {
+                "scheme_id": "TN_MTY4",
+                "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+                "score": 0.6931179761886597
+            },
+            {
+                "scheme_id": "TN_Mjg=",
+                "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+                "score": 0.6927948594093323
+            },
+            {
+                "scheme_id": "TN_MjU=",
+                "scheme_name": "Subsidy on the cost of Patent Registration in India or abroad",
+                "score": 0.6898022890090942
+            }
+        ],
+        "graph_results": [
+            {
+                "scheme_id": "TN_MTE3",
+                "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTE4",
+                "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTI1NA==",
+                "scheme_name": "Micro Nutrient spray",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTI4MA==",
+                "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTIyOA==",
+                "scheme_name": "Organizing Block Demonstration",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTM5OQ==",
+                "scheme_name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTM=",
+                "scheme_name": "Low Tension power tariff subsidy",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTMxNA==",
+                "scheme_name": "Pipes carrying water from source to field - Pulses ISPOM",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTQ1MQ==",
+                "scheme_name": "Distribution of Rhizobium Packets - Oilseeds",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTQ1Mg==",
+                "scheme_name": "Production of Foundation Seeds",
+                "score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            }
+        ],
+        "fused_results": [
+            {
+                "scheme_id": "TN_MTE4",
+                "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+                "rrf_score": 0.031054405392392875,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 7,
+                "vector_score": 0.6946394443511963,
+                "graph_rank": 2,
+                "graph_score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTM=",
+                "scheme_name": "Low Tension power tariff subsidy",
+                "rrf_score": 0.031054405392392875,
+                "retrieval_methods": [
+                    "vector",
+                    "graph"
+                ],
+                "vector_rank": 2,
+                "vector_score": 0.7155555486679077,
+                "graph_rank": 7,
+                "graph_score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTE3",
+                "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+                "rrf_score": 0.01639344262295082,
+                "retrieval_methods": [
+                    "graph"
+                ],
+                "graph_rank": 1,
+                "graph_score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            },
+            {
+                "scheme_id": "TN_MTU=",
+                "scheme_name": "Generator subsidy",
+                "rrf_score": 0.01639344262295082,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 1,
+                "vector_score": 0.834517240524292
+            },
+            {
+                "scheme_id": "TN_MTI1NA==",
+                "scheme_name": "Micro Nutrient spray",
+                "rrf_score": 0.015873015873015872,
+                "retrieval_methods": [
+                    "graph"
+                ],
+                "graph_rank": 3,
+                "graph_score": 1.5,
+                "matched_entities": [
+                    "Subsidy"
+                ]
+            }
+        ],
+        "contexts": [
+            {
+                "citation_id": "S1",
+                "scheme_id": "TN_MTE4",
+                "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE4",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Subsidy",
+                "description": "Loan assistance to Income Generation activities and Revolving Fund to Self Help Groups.",
+                "funding_pattern": "Subsidy :1200/-",
+                "application_process": "1)Chairman / District Collector, 2)Project Officer /Joint Director of Agriculture , DWDA, (PIA) at District level.\n\n1)Chief Executive Officer, State Level Nodal Agency, Chennai-32 (at State level)",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTE4",
+                    "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+                    "rrf_score": 0.031054405392392875,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 7,
+                    "vector_score": 0.6946394443511963,
+                    "graph_rank": 2,
+                    "graph_score": 1.5,
+                    "matched_entities": [
+                        "Subsidy"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S2",
+                "scheme_id": "TN_MTM=",
+                "scheme_name": "Low Tension power tariff subsidy",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Subsidy",
+                "description": "251 industrially backward blocks as listed in Annexure I and Industrial Estates promoted by the Government and Agencies like SIPCOT, TANSIDCO (excluding industrial estates located within the radius of 50 kms from Chennai City Centre)\n\nAll 385 blocks in the State for Agro based enterprises",
+                "funding_pattern": "20% on power consumption charges for 36 months from Date of Commence -ment of Production or date of power connection whichever is later.",
+                "application_process": "1.For issue of Eligibility Certificate (EC) Within three months from the date of commencement of production or date of power connection, whichever is later. 2. For submission of subsidy claims The first claim should be preferred within 30 days from the date of issue of EC. Subsequent claims should be submitted once in six months i.e. the bills raised by TNEB from January to June should be preferred before August 31st of the year and from July to December before 28th of February of the succeeding year",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTM=",
+                    "scheme_name": "Low Tension power tariff subsidy",
+                    "rrf_score": 0.031054405392392875,
+                    "retrieval_methods": [
+                        "vector",
+                        "graph"
+                    ],
+                    "vector_rank": 2,
+                    "vector_score": 0.7155555486679077,
+                    "graph_rank": 7,
+                    "graph_score": 1.5,
+                    "matched_entities": [
+                        "Subsidy"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S3",
+                "scheme_id": "TN_MTE3",
+                "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE3",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Subsidy",
+                "description": "Demonstration for popularizing new crops/ varieties, and new technologies in Agriculture and allied sectors. Diversification of production systems like Dryland Horticulture, Agro Forestry, Household production system,Adoption of proven technology, activities like INM, IPM, Fodder development, Organic farming, Multiple cropping, Improved inter cropping seed village concept, Fisheries development in village ponds, farm ponds and tanks, Sericulture, back yard poultry,Livestock management and other micro enterprises etc. are carried out under this component.",
+                "funding_pattern": "Subsidy :1560/-",
+                "application_process": "1)Chairman / District Collector, 2)Project Officer /Joint Director of Agriculture , DWDA, (PIA) at District level.\n\n1)Chief Executive Officer, State Level Nodal Agency, Chennai-32 (at State level)",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTE3",
+                    "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+                    "rrf_score": 0.01639344262295082,
+                    "retrieval_methods": [
+                        "graph"
+                    ],
+                    "graph_rank": 1,
+                    "graph_score": 1.5,
+                    "matched_entities": [
+                        "Subsidy"
+                    ]
+                }
+            },
+            {
+                "citation_id": "S4",
+                "scheme_id": "TN_MTU=",
+                "scheme_name": "Generator subsidy",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Subsidy",
+                "description": "Anywhere in the State",
+                "funding_pattern": "25% on the cost of the generator sets upto 125 KVA capacity",
+                "application_process": "Within six months from the date of purchase of the generator set or date of installation of the generator set, whichever is later.",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTU=",
+                    "scheme_name": "Generator subsidy",
+                    "rrf_score": 0.01639344262295082,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 1,
+                    "vector_score": 0.834517240524292
+                }
+            },
+            {
+                "citation_id": "S5",
+                "scheme_id": "TN_MTI1NA==",
+                "scheme_name": "Micro Nutrient spray",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTI1NA==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Subsidy",
+                "description": "All farmers are eligible limited to target 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "funding_pattern": "A subsidy of 50% or Rs.70/- per ha whichever is less.",
+                "application_process": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTI1NA==",
+                    "scheme_name": "Micro Nutrient spray",
+                    "rrf_score": 0.015873015873015872,
+                    "retrieval_methods": [
+                        "graph"
+                    ],
+                    "graph_rank": 3,
+                    "graph_score": 1.5,
+                    "matched_entities": [
+                        "Subsidy"
+                    ]
+                }
+            }
+        ],
+        "timings": {
+            "query_preparation": 0.806,
+            "hybrid_retrieval": 0.244,
+            "answer_generation": 1.199,
+            "total": 2.249
+        },
+        "answer": "- The Generator subsidy provides 25% of the generator set’s cost, for sets up to 125 KVA capacity. [1]\n- The listed application timeframe is within six months of the generator’s purchase date or installation date, whichever is later. [1]\n- The evidence lists manufacturers as beneficiaries, so it does not establish that other buyers are eligible. [1]\n\nSome requested information could not be confirmed from the available scheme documents.\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+        "claims": [
+            {
+                "text": "The Generator subsidy provides 25% of the generator set’s cost, for sets up to 125 KVA capacity.",
+                "citations": [
+                    {
+                        "evidence_id": "S4_E01",
+                        "scheme_id": "TN_MTU=",
+                        "scheme_name": "Generator subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+                        "source_field": "scheme_name",
+                        "text": "Generator subsidy"
+                    },
+                    {
+                        "evidence_id": "S4_E06",
+                        "scheme_id": "TN_MTU=",
+                        "scheme_name": "Generator subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+                        "source_field": "funding_pattern",
+                        "text": "25% on the cost of the generator sets upto 125 KVA capacity"
+                    }
+                ]
+            },
+            {
+                "text": "The listed application timeframe is within six months of the generator’s purchase date or installation date, whichever is later.",
+                "citations": [
+                    {
+                        "evidence_id": "S4_E07",
+                        "scheme_id": "TN_MTU=",
+                        "scheme_name": "Generator subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+                        "source_field": "application_process",
+                        "text": "Within six months from the date of purchase of the generator set or date of installation of the generator set, whichever is later."
+                    }
+                ]
+            },
+            {
+                "text": "The evidence lists manufacturers as beneficiaries, so it does not establish that other buyers are eligible.",
+                "citations": [
+                    {
+                        "evidence_id": "S4_E03",
+                        "scheme_id": "TN_MTU=",
+                        "scheme_name": "Generator subsidy",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+                        "source_field": "beneficiaries",
+                        "text": "Manufacturers"
+                    }
+                ]
+            }
+        ],
+        "sources": [
+            {
+                "number": 1,
+                "scheme_name": "Generator subsidy",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU="
+            }
+        ],
+        "rejected_claims": [],
+        "insufficient_information": true
+    },
+    {
+        "question": "What government schemes are available for buying a residential apartment in Canada?",
+        "query_understanding": {
+            "entities": [
+                {
+                    "label": "Sector",
+                    "name": "Housing"
+                },
+                {
+                    "label": "State",
+                    "name": "Canada"
+                }
+            ],
+            "intent": "scheme_discovery"
+        },
+        "query_warning": null,
+        "vector_results": [
+            {
+                "scheme_id": "TN_MTY4",
+                "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+                "score": 0.6763700842857361
+            },
+            {
+                "scheme_id": "TN_Mg==",
+                "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+                "score": 0.673896312713623
+            },
+            {
+                "scheme_id": "TN_MTY3",
+                "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                "score": 0.6727107763290405
+            },
+            {
+                "scheme_id": "TN_Nw==",
+                "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                "score": 0.6600609421730042
+            },
+            {
+                "scheme_id": "TN_MTY2",
+                "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+                "score": 0.6556302309036255
+            },
+            {
+                "scheme_id": "TN_OA==",
+                "scheme_name": "Stamp duty exemption on mortgaged and pledged documents",
+                "score": 0.6494590044021606
+            },
+            {
+                "scheme_id": "TN_MTE4",
+                "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+                "score": 0.647800624370575
+            },
+            {
+                "scheme_id": "TN_MjE=",
+                "scheme_name": "Price Preference for Micro and Small Enterprises in Government purchases",
+                "score": 0.6465184688568115
+            },
+            {
+                "scheme_id": "TN_MzE=",
+                "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                "score": 0.6461650729179382
+            },
+            {
+                "scheme_id": "TN_MTY=",
+                "scheme_name": "Term loan obtained for Technology upgradation / modernisation schemes",
+                "score": 0.6457889080047607
+            }
+        ],
+        "graph_results": [],
+        "fused_results": [
+            {
+                "scheme_id": "TN_MTY4",
+                "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+                "rrf_score": 0.01639344262295082,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 1,
+                "vector_score": 0.6763700842857361
+            },
+            {
+                "scheme_id": "TN_Mg==",
+                "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+                "rrf_score": 0.016129032258064516,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 2,
+                "vector_score": 0.673896312713623
+            },
+            {
+                "scheme_id": "TN_MTY3",
+                "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                "rrf_score": 0.015873015873015872,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 3,
+                "vector_score": 0.6727107763290405
+            },
+            {
+                "scheme_id": "TN_Nw==",
+                "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                "rrf_score": 0.015625,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 4,
+                "vector_score": 0.6600609421730042
+            },
+            {
+                "scheme_id": "TN_MTY2",
+                "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+                "rrf_score": 0.015384615384615385,
+                "retrieval_methods": [
+                    "vector"
+                ],
+                "vector_rank": 5,
+                "vector_score": 0.6556302309036255
+            }
+        ],
+        "contexts": [
+            {
+                "citation_id": "S1",
+                "scheme_id": "TN_MTY4",
+                "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY4",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Farmers",
+                "benefit_type": "Incentives",
+                "description": "Outside a radius of 30 kms from Chennai City Centre",
+                "funding_pattern": "20% of the cost of approved infrastructure items",
+                "application_process": "To apply to SIPCOT",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTY4",
+                    "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+                    "rrf_score": 0.01639344262295082,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 1,
+                    "vector_score": 0.6763700842857361
+                }
+            },
+            {
+                "citation_id": "S2",
+                "scheme_id": "TN_Mg==",
+                "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mg==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Incentives",
+                "description": "Outside a radius of 30 kms from Chennai City Centre",
+                "funding_pattern": "50% rebate on stamp duty and registration charges.",
+                "application_process": "To apply to SIPCOT",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_Mg==",
+                    "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+                    "rrf_score": 0.016129032258064516,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 2,
+                    "vector_score": 0.673896312713623
+                }
+            },
+            {
+                "citation_id": "S3",
+                "scheme_id": "TN_MTY3",
+                "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY3",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Incentives",
+                "description": "All new / expansion schemes of SIPCOT Industrial Estates",
+                "funding_pattern": "Quantum of incentives 20% of the area",
+                "application_process": "To apply to SIPCOT",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTY3",
+                    "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                    "rrf_score": 0.015873015873015872,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 3,
+                    "vector_score": 0.6727107763290405
+                }
+            },
+            {
+                "citation_id": "S4",
+                "scheme_id": "TN_Nw==",
+                "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=Nw==",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Incentives",
+                "description": "Industrial Estates developed by TANSIDCO or Govt.\n\n251 backward blocks as listed in Annexure I",
+                "funding_pattern": "50% of stamp duty and registration charges",
+                "application_process": "All new Micro and Small Enterprises",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_Nw==",
+                    "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                    "rrf_score": 0.015625,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 4,
+                    "vector_score": 0.6600609421730042
+                }
+            },
+            {
+                "citation_id": "S5",
+                "scheme_id": "TN_MTY2",
+                "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY2",
+                "department": "Agriculture - Farmers Welfare Department",
+                "beneficiaries": "Manufacturers",
+                "benefit_type": "Incentives",
+                "description": "All TANSIDCO Industrial Estates",
+                "funding_pattern": "Quantum of incentives-30% of the area",
+                "application_process": "To apply to SIDCO",
+                "introduced_on": null,
+                "quality_flags": [
+                    "district_not_structured",
+                    "introduction_date_unknown",
+                    "attachment_requires_verification",
+                    "department_classification_unverified",
+                    "current_scheme_status_unverified"
+                ],
+                "retrieval_metadata": {
+                    "scheme_id": "TN_MTY2",
+                    "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+                    "rrf_score": 0.015384615384615385,
+                    "retrieval_methods": [
+                        "vector"
+                    ],
+                    "vector_rank": 5,
+                    "vector_score": 0.6556302309036255
+                }
+            }
+        ],
+        "timings": {
+            "query_preparation": 1.315,
+            "hybrid_retrieval": 0.186,
+            "answer_generation": 1.722,
+            "total": 3.223
+        },
+        "answer": "- The supplied evidence does not identify any scheme for buying a residential apartment in Canada. It describes incentives relating to industrial estates, including infrastructure subsidies and stamp-duty rebates, rather than residential apartment purchases. [1] [2]\n\nSome requested information could not be confirmed from the available scheme documents.\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+        "claims": [
+            {
+                "text": "The supplied evidence does not identify any scheme for buying a residential apartment in Canada. It describes incentives relating to industrial estates, including infrastructure subsidies and stamp-duty rebates, rather than residential apartment purchases.",
+                "citations": [
+                    {
+                        "evidence_id": "S1_E01",
+                        "scheme_id": "TN_MTY4",
+                        "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY4",
+                        "source_field": "scheme_name",
+                        "text": "Infrastructure subsidy for Privately Developed Industrial Estates."
+                    },
+                    {
+                        "evidence_id": "S1_E06",
+                        "scheme_id": "TN_MTY4",
+                        "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY4",
+                        "source_field": "funding_pattern",
+                        "text": "20% of the cost of approved infrastructure items"
+                    },
+                    {
+                        "evidence_id": "S2_E01",
+                        "scheme_id": "TN_Mg==",
+                        "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mg==",
+                        "source_field": "scheme_name",
+                        "text": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+                    },
+                    {
+                        "evidence_id": "S2_E06",
+                        "scheme_id": "TN_Mg==",
+                        "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+                        "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mg==",
+                        "source_field": "funding_pattern",
+                        "text": "50% rebate on stamp duty and registration charges."
+                    }
+                ]
+            }
+        ],
+        "sources": [
+            {
+                "number": 1,
+                "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTY4"
+            },
+            {
+                "number": 2,
+                "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+                "source_url": "https://www.tn.gov.in/scheme_details.php?id=Mg=="
+            }
+        ],
+        "rejected_claims": [],
+        "insufficient_information": true
+    }
+]

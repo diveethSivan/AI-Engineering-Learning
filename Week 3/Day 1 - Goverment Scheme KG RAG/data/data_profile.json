@@ -1,0 +1,144 @@
+{
+    "total_records": 53,
+    "total_fields": 21,
+    "unique_urls": 53,
+    "duplicate_urls": 0,
+    "unique_titles": 53,
+    "duplicate_titles": 0,
+    "unique_descriptions": 25,
+    "field_completeness": {
+        "Age From": {
+            "populated": 0,
+            "missing": 53,
+            "completeness_percentage": 0.0
+        },
+        "Age To": {
+            "populated": 0,
+            "missing": 53,
+            "completeness_percentage": 0.0
+        },
+        "Associated Scheme": {
+            "populated": 0,
+            "missing": 53,
+            "completeness_percentage": 0.0
+        },
+        "Beneficiaries": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        },
+        "Community": {
+            "populated": 0,
+            "missing": 53,
+            "completeness_percentage": 0.0
+        },
+        "Concerned Department": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        },
+        "Concerned District": {
+            "populated": 0,
+            "missing": 53,
+            "completeness_percentage": 0.0
+        },
+        "Description": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        },
+        "Funding Pattern": {
+            "populated": 51,
+            "missing": 2,
+            "completeness_percentage": 96.23
+        },
+        "How To avail": {
+            "populated": 51,
+            "missing": 2,
+            "completeness_percentage": 96.23
+        },
+        "Income": {
+            "populated": 0,
+            "missing": 53,
+            "completeness_percentage": 0.0
+        },
+        "Introduced On": {
+            "populated": 1,
+            "missing": 52,
+            "completeness_percentage": 1.89
+        },
+        "Organisation Name": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        },
+        "Scheme Details": {
+            "populated": 0,
+            "missing": 53,
+            "completeness_percentage": 0.0
+        },
+        "Scheme Title/Name": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        },
+        "Scheme Type": {
+            "populated": 24,
+            "missing": 29,
+            "completeness_percentage": 45.28
+        },
+        "Sponsered By": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        },
+        "Types of Benefits": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        },
+        "Uploaded File": {
+            "populated": 0,
+            "missing": 53,
+            "completeness_percentage": 0.0
+        },
+        "scraped_at": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        },
+        "source_url": {
+            "populated": 53,
+            "missing": 0,
+            "completeness_percentage": 100.0
+        }
+    },
+    "categorical_distributions": {
+        "Concerned Department": {
+            "Agriculture - Farmers Welfare Department": 53
+        },
+        "Beneficiaries": {
+            "Farmers": 35,
+            "Manufacturers": 18
+        },
+        "Types of Benefits": {
+            "Grants": 9,
+            "Subsidy": 32,
+            "Incentives": 12
+        },
+        "Sponsered By": {
+            "State": 53
+        },
+        "Scheme Type": {
+            "Download": 24
+        }
+    },
+    "repeated_descriptions": {
+        "all maize growing farmers are eligible to avail of the subsidy under this scheme in the districts of coimbatore, dindigul, erode, dharmapuri, krishnagiri, namakkal, perambalur, virudhunagar, theni, villupuram, vellore, salem, pudukkottai, madurai, sivagangai, trichy, tirunelveli and thoothukudi. preference will be given to small/marginal farmers 24% flow to sc/st farmers will be ensured 20% flow to women farmers/ women groups": 5,
+        "those farmers who produce and supply foundation and certified class seeds to the department are elligible to avail of the benefit": 5,
+        "all farmers who raise seed farms with pulses crop are eligible to avail the subsidy subject to availability of funds. sc/st 24%, farm women 20%": 7,
+        "outside a radius of 30 kms from chennai city centre": 2,
+        "all farmers are eligible limited to target 24% flow to sc/st farmers will be ensured 20% flow to women farmers/ women groups": 4,
+        "anywhere in the state": 11
+    }
+}

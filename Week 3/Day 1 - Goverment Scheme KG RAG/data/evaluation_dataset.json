@@ -1,0 +1,829 @@
+[
+  {
+    "case_id": "Q001",
+    "question": "What is the subsidy for buying a generator?",
+    "category": "financial_benefit",
+    "relevant_scheme_ids": [
+      "TN_MTU="
+    ],
+    "expected_scheme_names": [
+      "Generator subsidy"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q002",
+    "question": "How much assistance is available for purchasing a generator set?",
+    "category": "semantic_paraphrase",
+    "relevant_scheme_ids": [
+      "TN_MTU="
+    ],
+    "expected_scheme_names": [
+      "Generator subsidy"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q003",
+    "question": "What is the application deadline for the Generator subsidy?",
+    "category": "application_deadline",
+    "relevant_scheme_ids": [
+      "TN_MTU="
+    ],
+    "expected_scheme_names": [
+      "Generator subsidy"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q004",
+    "question": "How can I apply for Training to Farmers?",
+    "category": "application_process",
+    "relevant_scheme_ids": [
+      "TN_MTU2Ng=="
+    ],
+    "expected_scheme_names": [
+      "Training to Farmers"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q005",
+    "question": "How much financial assistance is provided under Training to Farmers?",
+    "category": "financial_benefit",
+    "relevant_scheme_ids": [
+      "TN_MTU2Ng=="
+    ],
+    "expected_scheme_names": [
+      "Training to Farmers"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q006",
+    "question": "Which scheme directly subsidizes electricity consumption charges?",
+    "category": "semantic_retrieval",
+    "relevant_scheme_ids": [
+      "TN_MTM="
+    ],
+    "expected_scheme_names": [
+      "Low Tension power tariff subsidy"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q007",
+    "question": "What schemes are available for maize farmers in Coimbatore?",
+    "category": "multi_entity",
+    "relevant_scheme_ids": [
+      "TN_MTQyMw==",
+      "TN_MTE0Mw==",
+      "TN_OTAw",
+      "TN_MTU2Ng==",
+      "TN_ODIy"
+    ],
+    "expected_scheme_names": [
+      "Distribution of Certified Seeds of maize",
+      "Organizing Block Demonstration through Department and also through TNAU",
+      "Production of Certified Seeds of Maize",
+      "Training to Farmers",
+      "Distribution of Minikits at free of cost"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q008",
+    "question": "What is the financial assistance for certified maize seed distribution?",
+    "category": "financial_benefit",
+    "relevant_scheme_ids": [
+      "TN_MTQyMw=="
+    ],
+    "expected_scheme_names": [
+      "Distribution of Certified Seeds of maize"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q009",
+    "question": "What subsidy supports certified maize seed production?",
+    "category": "financial_benefit",
+    "relevant_scheme_ids": [
+      "TN_OTAw"
+    ],
+    "expected_scheme_names": [
+      "Production of Certified Seeds of Maize"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "Q010",
+    "question": "What is the funding pattern for Distribution of Minikits at free of cost?",
+    "category": "exact_scheme",
+    "relevant_scheme_ids": [
+      "TN_ODIy"
+    ],
+    "expected_scheme_names": [
+      "Distribution of Minikits at free of cost"
+    ],
+    "label_status": "provisional",
+    "split": "development"
+  },
+  {
+    "case_id": "TITLE_001",
+    "question": "Explain the funding pattern and benefits of the Training to Farmers scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTU2Ng=="
+    ],
+    "expected_scheme_names": [
+      "Training to Farmers"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_002",
+    "question": "Explain the funding pattern and benefits of the Production of Foundation and Certified Seeds scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_ODAz"
+    ],
+    "expected_scheme_names": [
+      "Production of Foundation and Certified Seeds"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_003",
+    "question": "Explain the funding pattern and benefits of the Distribution of Nuclear Poly Hedrosis Virus scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTI4MA=="
+    ],
+    "expected_scheme_names": [
+      "Distribution of Nuclear Poly Hedrosis Virus"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_004",
+    "question": "Explain the funding pattern and benefits of the Distribution of Rhizobium Packets - Oilseeds scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQ1MQ=="
+    ],
+    "expected_scheme_names": [
+      "Distribution of Rhizobium Packets - Oilseeds"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_005",
+    "question": "Explain the funding pattern and benefits of the Livelihood activities for asset less persons-2012 scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_NDQw"
+    ],
+    "expected_scheme_names": [
+      "Livelihood activities for asset less persons-2012"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_006",
+    "question": "Explain the funding pattern and benefits of the Infrastructure subsidy for Privately Developed Industrial Estates. scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTY4"
+    ],
+    "expected_scheme_names": [
+      "Infrastructure subsidy for Privately Developed Industrial Estates."
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_007",
+    "question": "Explain the funding pattern and benefits of the Production of Foundation Seeds scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQ1Mg=="
+    ],
+    "expected_scheme_names": [
+      "Production of Foundation Seeds"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_008",
+    "question": "Explain the funding pattern and benefits of the Distribution of Gypsum scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQ5MQ=="
+    ],
+    "expected_scheme_names": [
+      "Distribution of Gypsum"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_009",
+    "question": "Explain the funding pattern and benefits of the Distribution of manually operated Plant Protection Equipment scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQzNw=="
+    ],
+    "expected_scheme_names": [
+      "Distribution of manually operated Plant Protection Equipment"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_010",
+    "question": "Explain the funding pattern and benefits of the Pipes carrying water from source to field - Pulses ISPOM scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTMxNA=="
+    ],
+    "expected_scheme_names": [
+      "Pipes carrying water from source to field - Pulses ISPOM"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_011",
+    "question": "Explain the funding pattern and benefits of the Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector. scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_Mjg="
+    ],
+    "expected_scheme_names": [
+      "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_012",
+    "question": "Explain the funding pattern and benefits of the Distribution of Rhizobium scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_OTE2"
+    ],
+    "expected_scheme_names": [
+      "Distribution of Rhizobium"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_013",
+    "question": "Explain the funding pattern and benefits of the Distribution of Soil Health card scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQzOA=="
+    ],
+    "expected_scheme_names": [
+      "Distribution of Soil Health card"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_014",
+    "question": "Explain the funding pattern and benefits of the Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_Nw=="
+    ],
+    "expected_scheme_names": [
+      "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_015",
+    "question": "Explain the funding pattern and benefits of the Training of Farmers on Pulses Production Technologies scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTA1OQ=="
+    ],
+    "expected_scheme_names": [
+      "Training of Farmers on Pulses Production Technologies"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_016",
+    "question": "Explain the funding pattern and benefits of the Distribution of Certified seeds - Oil Seeds scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_OTIw"
+    ],
+    "expected_scheme_names": [
+      "Distribution of Certified seeds - Oil Seeds"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_017",
+    "question": "Explain the funding pattern and benefits of the Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM) scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQxMg=="
+    ],
+    "expected_scheme_names": [
+      "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_018",
+    "question": "Explain the funding pattern and benefits of the Quality Paddy seed Distribution scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQwMQ=="
+    ],
+    "expected_scheme_names": [
+      "Quality Paddy seed Distribution"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_019",
+    "question": "Explain the funding pattern and benefits of the Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTY3"
+    ],
+    "expected_scheme_names": [
+      "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_020",
+    "question": "Explain the funding pattern and benefits of the Organizing Block Demonstration through Department and also through TNAU scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTE0Mw=="
+    ],
+    "expected_scheme_names": [
+      "Organizing Block Demonstration through Department and also through TNAU"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_021",
+    "question": "Explain the funding pattern and benefits of the Generator subsidy scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTU="
+    ],
+    "expected_scheme_names": [
+      "Generator subsidy"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_022",
+    "question": "Explain the funding pattern and benefits of the Production of Certified Seeds scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQyMQ=="
+    ],
+    "expected_scheme_names": [
+      "Production of Certified Seeds"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_023",
+    "question": "Explain the funding pattern and benefits of the Organizing Block demonstration on Polythene mulch Technology in Groundnut scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTUwMg=="
+    ],
+    "expected_scheme_names": [
+      "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_024",
+    "question": "Explain the funding pattern and benefits of the Special capital subsidy for thrust sector enterprises scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQ="
+    ],
+    "expected_scheme_names": [
+      "Special capital subsidy for thrust sector enterprises"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_025",
+    "question": "Explain the funding pattern and benefits of the Distribution of Minikits at free of cost scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_ODIy"
+    ],
+    "expected_scheme_names": [
+      "Distribution of Minikits at free of cost"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_026",
+    "question": "Explain the funding pattern and benefits of the Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_Mg=="
+    ],
+    "expected_scheme_names": [
+      "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_027",
+    "question": "Explain the funding pattern and benefits of the Unemployed Youth Employment Generation Programme (UYEGP) scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MzM="
+    ],
+    "expected_scheme_names": [
+      "Unemployed Youth Employment Generation Programme (UYEGP)"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_028",
+    "question": "Explain the funding pattern and benefits of the Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTM5OQ=="
+    ],
+    "expected_scheme_names": [
+      "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_029",
+    "question": "Explain the funding pattern and benefits of the Price Preference for Micro and Small Enterprises in Government purchases scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MjE="
+    ],
+    "expected_scheme_names": [
+      "Price Preference for Micro and Small Enterprises in Government purchases"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_030",
+    "question": "Explain the funding pattern and benefits of the Farmers Training scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTA0NA=="
+    ],
+    "expected_scheme_names": [
+      "Farmers Training"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_031",
+    "question": "Explain the funding pattern and benefits of the Farm Production System and micro enterprises - Sponsored By State Govt scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTE3"
+    ],
+    "expected_scheme_names": [
+      "Farm Production System and micro enterprises - Sponsored By State Govt"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_032",
+    "question": "Explain the funding pattern and benefits of the Waiver of Earnest Money Deposit for participation in Tenders scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MjQ="
+    ],
+    "expected_scheme_names": [
+      "Waiver of Earnest Money Deposit for participation in Tenders"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_033",
+    "question": "Explain the funding pattern and benefits of the Distribution of Certified Seeds of maize scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQyMw=="
+    ],
+    "expected_scheme_names": [
+      "Distribution of Certified Seeds of maize"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_034",
+    "question": "Explain the funding pattern and benefits of the Subsidy on the cost of Patent Registration in India or abroad scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MjU="
+    ],
+    "expected_scheme_names": [
+      "Subsidy on the cost of Patent Registration in India or abroad"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_035",
+    "question": "Explain the funding pattern and benefits of the Organizing Block Demonstration scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTIyOA=="
+    ],
+    "expected_scheme_names": [
+      "Organizing Block Demonstration"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_036",
+    "question": "Explain the funding pattern and benefits of the Reservation for Micro Enterprises in TANSIDCO Industrial Estates scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTY2"
+    ],
+    "expected_scheme_names": [
+      "Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_037",
+    "question": "Explain the funding pattern and benefits of the Reimbursement of hall rent for conducting exhibition by MSME Association scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MjY="
+    ],
+    "expected_scheme_names": [
+      "Reimbursement of hall rent for conducting exhibition by MSME Association"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_038",
+    "question": "Explain the funding pattern and benefits of the Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme) scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTc="
+    ],
+    "expected_scheme_names": [
+      "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_039",
+    "question": "Explain the funding pattern and benefits of the Low Tension power tariff subsidy scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTM="
+    ],
+    "expected_scheme_names": [
+      "Low Tension power tariff subsidy"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_040",
+    "question": "Explain the funding pattern and benefits of the Subsidy on the cost of Trade Mark Registration in India or abroad scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_Mjc="
+    ],
+    "expected_scheme_names": [
+      "Subsidy on the cost of Trade Mark Registration in India or abroad"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_041",
+    "question": "Explain the funding pattern and benefits of the Farmers Interest Group (FIG) scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTA5Mw=="
+    ],
+    "expected_scheme_names": [
+      "Farmers Interest Group (FIG)"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_042",
+    "question": "Explain the funding pattern and benefits of the Pipes carrying water from source to field scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTU2OQ=="
+    ],
+    "expected_scheme_names": [
+      "Pipes carrying water from source to field"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_043",
+    "question": "Explain the funding pattern and benefits of the Term loan obtained for Technology upgradation / modernisation schemes scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTY="
+    ],
+    "expected_scheme_names": [
+      "Term loan obtained for Technology upgradation / modernisation schemes"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_044",
+    "question": "Explain the funding pattern and benefits of the Livelihood activities for asset less persons - Sponsored By State Govt scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTE4"
+    ],
+    "expected_scheme_names": [
+      "Livelihood activities for asset less persons - Sponsored By State Govt"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_045",
+    "question": "Explain the funding pattern and benefits of the Skill Development Training Schemes and Skill Upgradation Training Schemes scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MzE="
+    ],
+    "expected_scheme_names": [
+      "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_046",
+    "question": "Explain the funding pattern and benefits of the Micro Nutrient spray scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTI1NA=="
+    ],
+    "expected_scheme_names": [
+      "Micro Nutrient spray"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_047",
+    "question": "Explain the funding pattern and benefits of the Term loan obtained under Credit Guarantee Fund Trust Scheme scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTk="
+    ],
+    "expected_scheme_names": [
+      "Term loan obtained under Credit Guarantee Fund Trust Scheme"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_048",
+    "question": "Explain the funding pattern and benefits of the Visit of Contract Farming farmers to the Research Stations in Karnataka scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_ODk5"
+    ],
+    "expected_scheme_names": [
+      "Visit of Contract Farming farmers to the Research Stations in Karnataka"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_049",
+    "question": "Explain the funding pattern and benefits of the Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTg="
+    ],
+    "expected_scheme_names": [
+      "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_050",
+    "question": "Explain the funding pattern and benefits of the Integrated Pest Management Demonstration cum Training scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTQ2MQ=="
+    ],
+    "expected_scheme_names": [
+      "Integrated Pest Management Demonstration cum Training"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_051",
+    "question": "Explain the funding pattern and benefits of the Stamp duty exemption on mortgaged and pledged documents scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_OA=="
+    ],
+    "expected_scheme_names": [
+      "Stamp duty exemption on mortgaged and pledged documents"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_052",
+    "question": "Explain the funding pattern and benefits of the Distribution of Gypsum - Oil Seeds scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_MTU0NA=="
+    ],
+    "expected_scheme_names": [
+      "Distribution of Gypsum - Oil Seeds"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  },
+  {
+    "case_id": "TITLE_053",
+    "question": "Explain the funding pattern and benefits of the Production of Certified Seeds of Maize scheme.",
+    "category": "synthetic_exact_title",
+    "relevant_scheme_ids": [
+      "TN_OTAw"
+    ],
+    "expected_scheme_names": [
+      "Production of Certified Seeds of Maize"
+    ],
+    "label_status": "provisional",
+    "split": "synthetic"
+  }
+]

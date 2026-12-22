@@ -1,0 +1,28 @@
+{
+    "model": "gpt-6-luna",
+    "v1": {
+        "input_tokens": 712,
+        "output_tokens": 3018,
+        "total_tokens": 3730,
+        "semantic_relationships": 23,
+        "evidence_match_rate": 86.96
+    },
+    "v2": {
+        "input_tokens": 693,
+        "output_tokens": 1139,
+        "total_tokens": 1832,
+        "semantic_candidates": 23,
+        "evidence_verified": 23,
+        "evidence_rejected": 0,
+        "evidence_match_rate": 100.0,
+        "elapsed_seconds": 8.91
+    },
+    "comparison": {
+        "output_token_reduction_percent": 62.26,
+        "total_token_reduction_percent": 50.88,
+        "matched_relationships": 23,
+        "v1_relationship_agreement_percent": 100.0,
+        "missing_relationships": [],
+        "additional_relationships": []
+    }
+}

@@ -1,0 +1,1407 @@
+{
+  "benchmark_type": "shared_candidate_ablation",
+  "split": "development",
+  "label_status": "provisional",
+  "requested_cases": 10,
+  "completed_cases": 10,
+  "failed_cases": 0,
+  "unprocessed_cases": 0,
+  "k": 5,
+  "summary": {
+    "vector_only": {
+      "precision_at_k": 0.28,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.9,
+      "hit_rate": 1.0,
+      "precision_returned": 0.28
+    },
+    "graph_only": {
+      "precision_at_k": 0.22,
+      "recall_at_k": 0.7,
+      "reciprocal_rank": 0.5833333333333334,
+      "hit_rate": 0.7,
+      "precision_returned": 0.38
+    },
+    "static_hybrid": {
+      "precision_at_k": 0.28,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.825,
+      "hit_rate": 1.0,
+      "precision_returned": 0.28
+    },
+    "adaptive_hybrid": {
+      "precision_at_k": 0.28,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.95,
+      "hit_rate": 1.0,
+      "precision_returned": 0.28
+    }
+  },
+  "errors": [],
+  "details": [
+    {
+      "case_id": "Q001",
+      "question": "What is the subsidy for buying a generator?",
+      "category": "financial_benefit",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_MTU="
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_MTU=",
+          "TN_MTM=",
+          "TN_MTQzNw==",
+          "TN_MTQ=",
+          "TN_MjE="
+        ],
+        "graph_only": [
+          "TN_MTE3",
+          "TN_MTE4",
+          "TN_MTI1NA==",
+          "TN_MTI4MA==",
+          "TN_MTIyOA=="
+        ],
+        "static_hybrid": [
+          "TN_MTM=",
+          "TN_MTQ1MQ==",
+          "TN_MTE3",
+          "TN_MTU=",
+          "TN_MTE4"
+        ],
+        "adaptive_hybrid": [
+          "TN_MTM=",
+          "TN_MTU=",
+          "TN_MTQ1MQ==",
+          "TN_MTQzNw==",
+          "TN_MTQ="
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_rate": 0.0,
+          "precision_returned": 0.0,
+          "retrieved_count": 5
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.25,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 3.9924119999923278,
+      "pipeline_timings": {
+        "query_preparation": 1.357,
+        "hybrid_retrieval": 0.422,
+        "answer_generation": 2.214,
+        "total": 3.992
+      },
+      "answer": "- Under the Generator subsidy, the stated benefit is 25% of the generator-set cost for sets up to 125 KVA capacity. [1]\n- The scheme lists manufacturers as beneficiaries and states that it applies anywhere in the State. [1]\n- The source does not provide further eligibility conditions or clarify whether applicants other than manufacturers can receive this subsidy. [1]\n\nSome requested information could not be confirmed from the available scheme documents.\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Generator subsidy",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU="
+        }
+      ],
+      "claims": [
+        {
+          "text": "Under the Generator subsidy, the stated benefit is 25% of the generator-set cost for sets up to 125 KVA capacity.",
+          "citations": [
+            {
+              "evidence_id": "S2_E01",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "scheme_name",
+              "text": "Generator subsidy"
+            },
+            {
+              "evidence_id": "S2_E06",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "funding_pattern",
+              "text": "25% on the cost of the generator sets upto 125 KVA capacity"
+            }
+          ]
+        },
+        {
+          "text": "The scheme lists manufacturers as beneficiaries and states that it applies anywhere in the State.",
+          "citations": [
+            {
+              "evidence_id": "S2_E03",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "beneficiaries",
+              "text": "Manufacturers"
+            },
+            {
+              "evidence_id": "S2_E05",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "description",
+              "text": "Anywhere in the State"
+            }
+          ]
+        },
+        {
+          "text": "The source does not provide further eligibility conditions or clarify whether applicants other than manufacturers can receive this subsidy.",
+          "citations": [
+            {
+              "evidence_id": "S2_E03",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "beneficiaries",
+              "text": "Manufacturers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q002",
+      "question": "How much assistance is available for purchasing a generator set?",
+      "category": "semantic_paraphrase",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_MTU="
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_MTU=",
+          "TN_MTE4",
+          "TN_MTQzNw==",
+          "TN_MTQxMg==",
+          "TN_MTM="
+        ],
+        "graph_only": [],
+        "static_hybrid": [
+          "TN_MTU=",
+          "TN_MTE4",
+          "TN_MTQzNw==",
+          "TN_MTQxMg==",
+          "TN_MTM="
+        ],
+        "adaptive_hybrid": [
+          "TN_MTU=",
+          "TN_MTE4",
+          "TN_MTQzNw==",
+          "TN_MTQxMg==",
+          "TN_MTM="
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_rate": 0.0,
+          "precision_returned": 0.0,
+          "retrieved_count": 0
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 3.250623400002951,
+      "pipeline_timings": {
+        "query_preparation": 1.047,
+        "hybrid_retrieval": 0.2,
+        "answer_generation": 2.003,
+        "total": 3.251
+      },
+      "answer": "- The Generator subsidy provides 25% of the generator set’s cost for sets up to 125 KVA capacity; the source does not specify a fixed rupee maximum. [1]\n- The listed beneficiaries are manufacturers, so the evidence does not establish that every purchaser is eligible. [1]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Generator subsidy",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU="
+        }
+      ],
+      "claims": [
+        {
+          "text": "The Generator subsidy provides 25% of the generator set’s cost for sets up to 125 KVA capacity; the source does not specify a fixed rupee maximum.",
+          "citations": [
+            {
+              "evidence_id": "S1_E06",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "funding_pattern",
+              "text": "25% on the cost of the generator sets upto 125 KVA capacity"
+            }
+          ]
+        },
+        {
+          "text": "The listed beneficiaries are manufacturers, so the evidence does not establish that every purchaser is eligible.",
+          "citations": [
+            {
+              "evidence_id": "S1_E03",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "beneficiaries",
+              "text": "Manufacturers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q003",
+      "question": "What is the application deadline for the Generator subsidy?",
+      "category": "application_deadline",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_MTU="
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_MTU=",
+          "TN_MTM=",
+          "TN_Mjg=",
+          "TN_OA==",
+          "TN_MTQ1Mg=="
+        ],
+        "graph_only": [
+          "TN_MTU=",
+          "TN_MTE3",
+          "TN_MTE4",
+          "TN_MTI1NA==",
+          "TN_MTI4MA=="
+        ],
+        "static_hybrid": [
+          "TN_MTU=",
+          "TN_MTM=",
+          "TN_MTI1NA==",
+          "TN_MTE3",
+          "TN_MTE4"
+        ],
+        "adaptive_hybrid": [
+          "TN_MTU=",
+          "TN_MTI1NA==",
+          "TN_MTM=",
+          "TN_MTE3",
+          "TN_MTE4"
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 2.184807899990119,
+      "pipeline_timings": {
+        "query_preparation": 0.995,
+        "hybrid_retrieval": 0.212,
+        "answer_generation": 0.977,
+        "total": 2.185
+      },
+      "answer": "- For the Generator subsidy, the application must be submitted within six months from the date of purchase or installation of the generator set, whichever is later. [1]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Generator subsidy",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU="
+        }
+      ],
+      "claims": [
+        {
+          "text": "For the Generator subsidy, the application must be submitted within six months from the date of purchase or installation of the generator set, whichever is later.",
+          "citations": [
+            {
+              "evidence_id": "S1_E07",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "application_process",
+              "text": "Within six months from the date of purchase of the generator set or date of installation of the generator set, whichever is later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q004",
+      "question": "How can I apply for Training to Farmers?",
+      "category": "application_process",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_MTU2Ng=="
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_MTA0NA==",
+          "TN_MTU2Ng==",
+          "TN_MTA1OQ==",
+          "TN_MTQ2MQ==",
+          "TN_MzE="
+        ],
+        "graph_only": [
+          "TN_MTU2Ng==",
+          "TN_MTA0NA==",
+          "TN_MTA1OQ==",
+          "TN_MTA5Mw==",
+          "TN_MTE0Mw=="
+        ],
+        "static_hybrid": [
+          "TN_MTA0NA==",
+          "TN_MTU2Ng==",
+          "TN_MTA1OQ==",
+          "TN_MTA5Mw==",
+          "TN_MTQ2MQ=="
+        ],
+        "adaptive_hybrid": [
+          "TN_MTU2Ng==",
+          "TN_MTA0NA==",
+          "TN_MTA1OQ==",
+          "TN_MTA5Mw==",
+          "TN_MTE0Mw=="
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 3.4141976999817416,
+      "pipeline_timings": {
+        "query_preparation": 1.281,
+        "hybrid_retrieval": 0.268,
+        "answer_generation": 1.865,
+        "total": 3.414
+      },
+      "answer": "- For the “Training to Farmers” scheme, submit your application to one of the listed Agriculture Department offices: the Assistant Agricultural Officer at village level; the Agricultural Officer or Deputy Agricultural Officer at block level; the Assistant Director of Agriculture at block level; or the Joint Director of Agriculture at district level. [1]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Training to Farmers",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng=="
+        }
+      ],
+      "claims": [
+        {
+          "text": "For the “Training to Farmers” scheme, submit your application to one of the listed Agriculture Department offices: the Assistant Agricultural Officer at village level; the Agricultural Officer or Deputy Agricultural Officer at block level; the Assistant Director of Agriculture at block level; or the Joint Director of Agriculture at district level.",
+          "citations": [
+            {
+              "evidence_id": "S1_E07",
+              "scheme_id": "TN_MTU2Ng==",
+              "scheme_name": "Training to Farmers",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+              "source_field": "application_process",
+              "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q005",
+      "question": "How much financial assistance is provided under Training to Farmers?",
+      "category": "financial_benefit",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_MTU2Ng=="
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_MTA0NA==",
+          "TN_MTU2Ng==",
+          "TN_MTA1OQ==",
+          "TN_MTQ2MQ==",
+          "TN_MzE="
+        ],
+        "graph_only": [
+          "TN_MTU2Ng=="
+        ],
+        "static_hybrid": [
+          "TN_MTU2Ng==",
+          "TN_MTA0NA==",
+          "TN_MTA1OQ==",
+          "TN_MTQ2MQ==",
+          "TN_MzE="
+        ],
+        "adaptive_hybrid": [
+          "TN_MTU2Ng==",
+          "TN_MTA0NA==",
+          "TN_MTA1OQ==",
+          "TN_MTQ2MQ==",
+          "TN_MzE="
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 1.0,
+          "retrieved_count": 1
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 2.137918399996124,
+      "pipeline_timings": {
+        "query_preparation": 0.877,
+        "hybrid_retrieval": 0.203,
+        "answer_generation": 1.058,
+        "total": 2.138
+      },
+      "answer": "- Under Training to Farmers, financial assistance is Rs.300 per farmer for 2 days. [1]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Training to Farmers",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng=="
+        }
+      ],
+      "claims": [
+        {
+          "text": "Under Training to Farmers, financial assistance is Rs.300 per farmer for 2 days.",
+          "citations": [
+            {
+              "evidence_id": "S1_E01",
+              "scheme_id": "TN_MTU2Ng==",
+              "scheme_name": "Training to Farmers",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+              "source_field": "scheme_name",
+              "text": "Training to Farmers"
+            },
+            {
+              "evidence_id": "S1_E06",
+              "scheme_id": "TN_MTU2Ng==",
+              "scheme_name": "Training to Farmers",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+              "source_field": "funding_pattern",
+              "text": "Rs.300 per farmer for 2 days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q006",
+      "question": "Which scheme directly subsidizes electricity consumption charges?",
+      "category": "semantic_retrieval",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_MTM="
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_MTM=",
+          "TN_MTU=",
+          "TN_MTY4",
+          "TN_MTQ=",
+          "TN_MzE="
+        ],
+        "graph_only": [],
+        "static_hybrid": [
+          "TN_MTM=",
+          "TN_MTU=",
+          "TN_MTY4",
+          "TN_MTQ=",
+          "TN_MzE="
+        ],
+        "adaptive_hybrid": [
+          "TN_MTM=",
+          "TN_MTU=",
+          "TN_MTY4",
+          "TN_MTQ=",
+          "TN_MzE="
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_rate": 0.0,
+          "precision_returned": 0.0,
+          "retrieved_count": 0
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 2.8110824000032153,
+      "pipeline_timings": {
+        "query_preparation": 0.844,
+        "hybrid_retrieval": 0.198,
+        "answer_generation": 1.769,
+        "total": 2.811
+      },
+      "answer": "- The **Low Tension power tariff subsidy** directly subsidizes power consumption charges at 20% for 36 months, starting from the date of commencement of production or the date of power connection, whichever is later. [1]\n- The separate **Generator subsidy** applies to generator-set purchase cost, not electricity consumption charges. [2]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Low Tension power tariff subsidy",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM="
+        },
+        {
+          "number": 2,
+          "scheme_name": "Generator subsidy",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU="
+        }
+      ],
+      "claims": [
+        {
+          "text": "The **Low Tension power tariff subsidy** directly subsidizes power consumption charges at 20% for 36 months, starting from the date of commencement of production or the date of power connection, whichever is later.",
+          "citations": [
+            {
+              "evidence_id": "S1_E01",
+              "scheme_id": "TN_MTM=",
+              "scheme_name": "Low Tension power tariff subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+              "source_field": "scheme_name",
+              "text": "Low Tension power tariff subsidy"
+            },
+            {
+              "evidence_id": "S1_E06",
+              "scheme_id": "TN_MTM=",
+              "scheme_name": "Low Tension power tariff subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+              "source_field": "funding_pattern",
+              "text": "20% on power consumption charges for 36 months from Date of Commence -ment of Production or date of power connection whichever is later."
+            }
+          ]
+        },
+        {
+          "text": "The separate **Generator subsidy** applies to generator-set purchase cost, not electricity consumption charges.",
+          "citations": [
+            {
+              "evidence_id": "S2_E01",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "scheme_name",
+              "text": "Generator subsidy"
+            },
+            {
+              "evidence_id": "S2_E06",
+              "scheme_id": "TN_MTU=",
+              "scheme_name": "Generator subsidy",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+              "source_field": "funding_pattern",
+              "text": "25% on the cost of the generator sets upto 125 KVA capacity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q007",
+      "question": "What schemes are available for maize farmers in Coimbatore?",
+      "category": "multi_entity",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_MTQyMw==",
+        "TN_MTE0Mw==",
+        "TN_OTAw",
+        "TN_MTU2Ng==",
+        "TN_ODIy"
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_OTAw",
+          "TN_MTQyMw==",
+          "TN_MTU2Ng==",
+          "TN_ODIy",
+          "TN_MTE0Mw=="
+        ],
+        "graph_only": [
+          "TN_MTE0Mw==",
+          "TN_MTQyMw==",
+          "TN_MTU2Ng==",
+          "TN_ODIy",
+          "TN_OTAw"
+        ],
+        "static_hybrid": [
+          "TN_MTQyMw==",
+          "TN_MTE0Mw==",
+          "TN_OTAw",
+          "TN_MTU2Ng==",
+          "TN_ODIy"
+        ],
+        "adaptive_hybrid": [
+          "TN_MTQyMw==",
+          "TN_MTE0Mw==",
+          "TN_OTAw",
+          "TN_MTU2Ng==",
+          "TN_ODIy"
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 1.0,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 1.0,
+          "retrieved_count": 5
+        },
+        "static_hybrid": {
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 1.0,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 1.0,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 4.610107599990442,
+      "pipeline_timings": {
+        "query_preparation": 0.868,
+        "hybrid_retrieval": 0.203,
+        "answer_generation": 3.539,
+        "total": 4.61
+      },
+      "answer": "- The evidence lists these schemes for maize-growing farmers in Coimbatore: Distribution of Certified Seeds of maize; Organizing Block Demonstration through Department and also through TNAU; Production of Certified Seeds of Maize; Training to Farmers; and Distribution of Minikits at free of cost. [1] [2] [3] [4] [5]\n- Distribution of Certified Seeds of maize offers a subsidy of 50% of the seed cost, subject to a maximum of Rs.1200/- per Quintal, whichever is less. [1]\n- Organizing Block Demonstration through Department and also through TNAU provides Rs.4000/- per demonstration of 1 ha. each. [2]\n- Production of Certified Seeds of Maize provides Rs.1000/- per Quintal. [3]\n- Training to Farmers provides Rs.300 per farmer for 2 days. [4]\n- Distribution of Minikits at free of cost lists a 100% benefit; the evidence does not specify the minikit contents or quantity. [5]\n- The descriptions say all maize-growing farmers in Coimbatore and the other listed districts are eligible. They state that preference will be given to Small/Marginal farmers, 24% flow to SC/ST farmers will be ensured, and 20% flow to women farmers/women groups. [1] [2] [3] [4] [5]\n- For the schemes, the listed application contacts are the Assistant Agricultural Officer at village level; the Agricultural Officer / Deputy Agricultural Officer or Assistant Director of Agriculture at block level; and the Joint Director of Agriculture at district level. [1] [2] [3] [4] [5]\n\nSome requested information could not be confirmed from the available scheme documents.\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Distribution of Certified Seeds of maize",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw=="
+        },
+        {
+          "number": 2,
+          "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw=="
+        },
+        {
+          "number": 3,
+          "scheme_name": "Production of Certified Seeds of Maize",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw"
+        },
+        {
+          "number": 4,
+          "scheme_name": "Training to Farmers",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng=="
+        },
+        {
+          "number": 5,
+          "scheme_name": "Distribution of Minikits at free of cost",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy"
+        }
+      ],
+      "claims": [
+        {
+          "text": "The evidence lists these schemes for maize-growing farmers in Coimbatore: Distribution of Certified Seeds of maize; Organizing Block Demonstration through Department and also through TNAU; Production of Certified Seeds of Maize; Training to Farmers; and Distribution of Minikits at free of cost.",
+          "citations": [
+            {
+              "evidence_id": "S1_E01",
+              "scheme_id": "TN_MTQyMw==",
+              "scheme_name": "Distribution of Certified Seeds of maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+              "source_field": "scheme_name",
+              "text": "Distribution of Certified Seeds of maize"
+            },
+            {
+              "evidence_id": "S2_E01",
+              "scheme_id": "TN_MTE0Mw==",
+              "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+              "source_field": "scheme_name",
+              "text": "Organizing Block Demonstration through Department and also through TNAU"
+            },
+            {
+              "evidence_id": "S3_E01",
+              "scheme_id": "TN_OTAw",
+              "scheme_name": "Production of Certified Seeds of Maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+              "source_field": "scheme_name",
+              "text": "Production of Certified Seeds of Maize"
+            },
+            {
+              "evidence_id": "S4_E01",
+              "scheme_id": "TN_MTU2Ng==",
+              "scheme_name": "Training to Farmers",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+              "source_field": "scheme_name",
+              "text": "Training to Farmers"
+            },
+            {
+              "evidence_id": "S5_E01",
+              "scheme_id": "TN_ODIy",
+              "scheme_name": "Distribution of Minikits at free of cost",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+              "source_field": "scheme_name",
+              "text": "Distribution of Minikits at free of cost"
+            }
+          ]
+        },
+        {
+          "text": "Distribution of Certified Seeds of maize offers a subsidy of 50% of the seed cost, subject to a maximum of Rs.1200/- per Quintal, whichever is less.",
+          "citations": [
+            {
+              "evidence_id": "S1_E06",
+              "scheme_id": "TN_MTQyMw==",
+              "scheme_name": "Distribution of Certified Seeds of maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+              "source_field": "funding_pattern",
+              "text": "50% of the cost of the seed subject to a maximum of Rs.1200/-per Quintal whichever is less"
+            }
+          ]
+        },
+        {
+          "text": "Organizing Block Demonstration through Department and also through TNAU provides Rs.4000/- per demonstration of 1 ha. each.",
+          "citations": [
+            {
+              "evidence_id": "S2_E06",
+              "scheme_id": "TN_MTE0Mw==",
+              "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+              "source_field": "funding_pattern",
+              "text": "Rs.4000/-per demonstration of 1 ha. each"
+            }
+          ]
+        },
+        {
+          "text": "Production of Certified Seeds of Maize provides Rs.1000/- per Quintal.",
+          "citations": [
+            {
+              "evidence_id": "S3_E06",
+              "scheme_id": "TN_OTAw",
+              "scheme_name": "Production of Certified Seeds of Maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+              "source_field": "funding_pattern",
+              "text": "Rs.1000/- per Quintal"
+            }
+          ]
+        },
+        {
+          "text": "Training to Farmers provides Rs.300 per farmer for 2 days.",
+          "citations": [
+            {
+              "evidence_id": "S4_E06",
+              "scheme_id": "TN_MTU2Ng==",
+              "scheme_name": "Training to Farmers",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+              "source_field": "funding_pattern",
+              "text": "Rs.300 per farmer for 2 days."
+            }
+          ]
+        },
+        {
+          "text": "Distribution of Minikits at free of cost lists a 100% benefit; the evidence does not specify the minikit contents or quantity.",
+          "citations": [
+            {
+              "evidence_id": "S5_E06",
+              "scheme_id": "TN_ODIy",
+              "scheme_name": "Distribution of Minikits at free of cost",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+              "source_field": "funding_pattern",
+              "text": "100%"
+            }
+          ]
+        },
+        {
+          "text": "The descriptions say all maize-growing farmers in Coimbatore and the other listed districts are eligible. They state that preference will be given to Small/Marginal farmers, 24% flow to SC/ST farmers will be ensured, and 20% flow to women farmers/women groups.",
+          "citations": [
+            {
+              "evidence_id": "S1_E05",
+              "scheme_id": "TN_MTQyMw==",
+              "scheme_name": "Distribution of Certified Seeds of maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+              "source_field": "description",
+              "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+            },
+            {
+              "evidence_id": "S2_E05",
+              "scheme_id": "TN_MTE0Mw==",
+              "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+              "source_field": "description",
+              "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+            },
+            {
+              "evidence_id": "S3_E05",
+              "scheme_id": "TN_OTAw",
+              "scheme_name": "Production of Certified Seeds of Maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+              "source_field": "description",
+              "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+            },
+            {
+              "evidence_id": "S4_E05",
+              "scheme_id": "TN_MTU2Ng==",
+              "scheme_name": "Training to Farmers",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+              "source_field": "description",
+              "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+            },
+            {
+              "evidence_id": "S5_E05",
+              "scheme_id": "TN_ODIy",
+              "scheme_name": "Distribution of Minikits at free of cost",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+              "source_field": "description",
+              "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+            }
+          ]
+        },
+        {
+          "text": "For the schemes, the listed application contacts are the Assistant Agricultural Officer at village level; the Agricultural Officer / Deputy Agricultural Officer or Assistant Director of Agriculture at block level; and the Joint Director of Agriculture at district level.",
+          "citations": [
+            {
+              "evidence_id": "S1_E07",
+              "scheme_id": "TN_MTQyMw==",
+              "scheme_name": "Distribution of Certified Seeds of maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+              "source_field": "application_process",
+              "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+            },
+            {
+              "evidence_id": "S2_E07",
+              "scheme_id": "TN_MTE0Mw==",
+              "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+              "source_field": "application_process",
+              "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+            },
+            {
+              "evidence_id": "S3_E07",
+              "scheme_id": "TN_OTAw",
+              "scheme_name": "Production of Certified Seeds of Maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+              "source_field": "application_process",
+              "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+            },
+            {
+              "evidence_id": "S4_E07",
+              "scheme_id": "TN_MTU2Ng==",
+              "scheme_name": "Training to Farmers",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+              "source_field": "application_process",
+              "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+            },
+            {
+              "evidence_id": "S5_E07",
+              "scheme_id": "TN_ODIy",
+              "scheme_name": "Distribution of Minikits at free of cost",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+              "source_field": "application_process",
+              "text": "The application is to be submitted to:\n\nAssistant Agricultural officer at the Village Level\n\nAgricultural Officer / Deputy Agricultural Officer at the Block Level\n\nThe Assistant Director of Agriculture at the Block Level\n\nThe Joint Director of Agriculture at the District Level"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q008",
+      "question": "What is the financial assistance for certified maize seed distribution?",
+      "category": "financial_benefit",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_MTQyMw=="
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_MTQyMw==",
+          "TN_OTAw",
+          "TN_OTIw",
+          "TN_MTQyMQ==",
+          "TN_ODAz"
+        ],
+        "graph_only": [
+          "TN_MTE0Mw==",
+          "TN_MTQxMg==",
+          "TN_MTQyMw==",
+          "TN_MTU2Ng==",
+          "TN_ODIy"
+        ],
+        "static_hybrid": [
+          "TN_MTQyMw==",
+          "TN_OTAw",
+          "TN_MTQxMg==",
+          "TN_MTE0Mw==",
+          "TN_OTIw"
+        ],
+        "adaptive_hybrid": [
+          "TN_MTQyMw==",
+          "TN_OTAw",
+          "TN_MTQxMg==",
+          "TN_OTIw",
+          "TN_MTQyMQ=="
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 2.813107299996773,
+      "pipeline_timings": {
+        "query_preparation": 1.017,
+        "hybrid_retrieval": 0.479,
+        "answer_generation": 1.317,
+        "total": 2.813
+      },
+      "answer": "- Under “Distribution of Certified Seeds of maize,” the subsidy is 50% of the seed cost, subject to a maximum of Rs. 1,200 per quintal, whichever is less. [1]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Distribution of Certified Seeds of maize",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw=="
+        }
+      ],
+      "claims": [
+        {
+          "text": "Under “Distribution of Certified Seeds of maize,” the subsidy is 50% of the seed cost, subject to a maximum of Rs. 1,200 per quintal, whichever is less.",
+          "citations": [
+            {
+              "evidence_id": "S1_E01",
+              "scheme_id": "TN_MTQyMw==",
+              "scheme_name": "Distribution of Certified Seeds of maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+              "source_field": "scheme_name",
+              "text": "Distribution of Certified Seeds of maize"
+            },
+            {
+              "evidence_id": "S1_E06",
+              "scheme_id": "TN_MTQyMw==",
+              "scheme_name": "Distribution of Certified Seeds of maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+              "source_field": "funding_pattern",
+              "text": "50% of the cost of the seed subject to a maximum of Rs.1200/-per Quintal whichever is less"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q009",
+      "question": "What subsidy supports certified maize seed production?",
+      "category": "financial_benefit",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_OTAw"
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_OTAw",
+          "TN_MTQyMw==",
+          "TN_MTQyMQ==",
+          "TN_ODAz",
+          "TN_OTIw"
+        ],
+        "graph_only": [
+          "TN_MTQyMw==",
+          "TN_OTAw",
+          "TN_MTE0Mw==",
+          "TN_MTQxMg==",
+          "TN_MTU2Ng=="
+        ],
+        "static_hybrid": [
+          "TN_MTQyMw==",
+          "TN_OTAw",
+          "TN_MTQxMg==",
+          "TN_MTE0Mw==",
+          "TN_MTQyMQ=="
+        ],
+        "adaptive_hybrid": [
+          "TN_OTAw",
+          "TN_MTQyMw==",
+          "TN_MTQxMg==",
+          "TN_MTQyMQ==",
+          "TN_ODAz"
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 3.0976770000124816,
+      "pipeline_timings": {
+        "query_preparation": 0.958,
+        "hybrid_retrieval": 0.211,
+        "answer_generation": 1.929,
+        "total": 3.098
+      },
+      "answer": "- The “Production of Certified Seeds of Maize” scheme provides a subsidy of Rs.1000 per quintal. [1]\n- The source states that all maize-growing farmers in Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli, and Thoothukudi districts are eligible; preference is given to small and marginal farmers, and 24% flow to SC/ST farmers and 20% flow to women farmers/women groups are to be ensured. [1]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Production of Certified Seeds of Maize",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw"
+        }
+      ],
+      "claims": [
+        {
+          "text": "The “Production of Certified Seeds of Maize” scheme provides a subsidy of Rs.1000 per quintal.",
+          "citations": [
+            {
+              "evidence_id": "S1_E01",
+              "scheme_id": "TN_OTAw",
+              "scheme_name": "Production of Certified Seeds of Maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+              "source_field": "scheme_name",
+              "text": "Production of Certified Seeds of Maize"
+            },
+            {
+              "evidence_id": "S1_E04",
+              "scheme_id": "TN_OTAw",
+              "scheme_name": "Production of Certified Seeds of Maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+              "source_field": "benefit_type",
+              "text": "Subsidy"
+            },
+            {
+              "evidence_id": "S1_E06",
+              "scheme_id": "TN_OTAw",
+              "scheme_name": "Production of Certified Seeds of Maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+              "source_field": "funding_pattern",
+              "text": "Rs.1000/- per Quintal"
+            }
+          ]
+        },
+        {
+          "text": "The source states that all maize-growing farmers in Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli, and Thoothukudi districts are eligible; preference is given to small and marginal farmers, and 24% flow to SC/ST farmers and 20% flow to women farmers/women groups are to be ensured.",
+          "citations": [
+            {
+              "evidence_id": "S1_E05",
+              "scheme_id": "TN_OTAw",
+              "scheme_name": "Production of Certified Seeds of Maize",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+              "source_field": "description",
+              "text": "All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi.\n\nPreference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Q010",
+      "question": "What is the funding pattern for Distribution of Minikits at free of cost?",
+      "category": "exact_scheme",
+      "split": "development",
+      "expected_scheme_ids": [
+        "TN_ODIy"
+      ],
+      "rankings": {
+        "vector_only": [
+          "TN_ODIy",
+          "TN_MzE=",
+          "TN_Mjg=",
+          "TN_MTI1NA==",
+          "TN_MTQ1MQ=="
+        ],
+        "graph_only": [
+          "TN_ODIy"
+        ],
+        "static_hybrid": [
+          "TN_ODIy",
+          "TN_MzE=",
+          "TN_Mjg=",
+          "TN_MTI1NA==",
+          "TN_MTQ1MQ=="
+        ],
+        "adaptive_hybrid": [
+          "TN_ODIy",
+          "TN_MzE=",
+          "TN_Mjg=",
+          "TN_MTI1NA==",
+          "TN_MTQ1MQ=="
+        ]
+      },
+      "metrics": {
+        "vector_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "graph_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 1.0,
+          "retrieved_count": 1
+        },
+        "static_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        },
+        "adaptive_hybrid": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_rate": 1.0,
+          "precision_returned": 0.2,
+          "retrieved_count": 5
+        }
+      },
+      "shared_pipeline_seconds": 2.260577300010482,
+      "pipeline_timings": {
+        "query_preparation": 0.99,
+        "hybrid_retrieval": 0.199,
+        "answer_generation": 1.072,
+        "total": 2.261
+      },
+      "answer": "- The funding pattern for “Distribution of Minikits at free of cost” is 100%. [1]\n\nNote: Current scheme availability and official eligibility should be confirmed with the concerned government authority.",
+      "sources": [
+        {
+          "number": 1,
+          "scheme_name": "Distribution of Minikits at free of cost",
+          "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy"
+        }
+      ],
+      "claims": [
+        {
+          "text": "The funding pattern for “Distribution of Minikits at free of cost” is 100%.",
+          "citations": [
+            {
+              "evidence_id": "S1_E01",
+              "scheme_id": "TN_ODIy",
+              "scheme_name": "Distribution of Minikits at free of cost",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+              "source_field": "scheme_name",
+              "text": "Distribution of Minikits at free of cost"
+            },
+            {
+              "evidence_id": "S1_E06",
+              "scheme_id": "TN_ODIy",
+              "scheme_name": "Distribution of Minikits at free of cost",
+              "source_url": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+              "source_field": "funding_pattern",
+              "text": "100%"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mean_shared_pipeline_seconds": 3.0572510999976656
+}
