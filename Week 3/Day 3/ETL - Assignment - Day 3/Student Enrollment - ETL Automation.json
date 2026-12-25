@@ -1,0 +1,408 @@
+{
+  "name": "Student Enrollment - ETL Automation",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -640,
+        -96
+      ],
+      "id": "8494ba7e-cae7-4a63-b210-e11c9ea79e1b",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "operation": "download",
+        "fileId": {
+          "__rl": true,
+          "value": "1Ao_w3J0zc16rc6Jk-VWOxNFgsjJplL6a",
+          "mode": "list",
+          "cachedResultName": "student_enrollment_raw.csv",
+          "cachedResultUrl": "https://drive.google.com/file/d/1Ao_w3J0zc16rc6Jk-VWOxNFgsjJplL6a/view?usp=drivesdk"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        -416,
+        -96
+      ],
+      "id": "43241b8e-66be-47ac-91fd-0f47f801cf72",
+      "name": "Download file",
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "16EFhuyhXr1wkOAu",
+          "name": "Google Drive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "delimiter": ",",
+          "headerRow": true
+        }
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        -192,
+        -96
+      ],
+      "id": "b6a35d9d-1360-4601-b87f-9cc09c74848f",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "jsCode": "\nfunction cleanText(value) {\n    return String(value ?? \"\")\n        .trim()\n        .replace(/\\s+/g, \" \");\n}\n\nfunction titleCase(value) {\n    return cleanText(value)\n        .toLowerCase()\n        .replace(/\\b[a-z]/g, char => char.toUpperCase());\n}\n\nfunction normalizeCourse(value) {\n    const course = cleanText(value).toLowerCase();\n\n    const courseMap = {\n        \"python\": \"Python\",\n        \"ml\": \"Machine Learning\",\n        \"machine learning\": \"Machine Learning\",\n        \"data science\": \"Data Science\"\n    };\n\n    return courseMap[course] ?? titleCase(value);\n}\n\nfunction normalizeDate(value) {\n    const date = cleanText(value);\n\n    const match = date.match(\n        /^(\\d{1,2})[-/](\\d{1,2})[-/](\\d{4})$/\n    );\n\n    if (!match) return \"\";\n\n    const [, day, month, year] = match;\n\n    const parsed = new Date(\n        Date.UTC(Number(year), Number(month) - 1, Number(day))\n    );\n\n    if (\n        parsed.getUTCFullYear() !== Number(year) ||\n        parsed.getUTCMonth() + 1 !== Number(month) ||\n        parsed.getUTCDate() !== Number(day)\n    ) {\n        return \"\";\n    }\n\n    return parsed.toISOString().slice(0, 10);\n}\n\nreturn $input.all().map((item, index) => {\n\n    const row = item.json;\n\n    const email = cleanText(row.Email).toLowerCase();\n    const phone = cleanText(row.Phone).replace(/[\\s-]/g, \"\");\n    const course = normalizeCourse(row.Course);\n    const fee = cleanText(row.Fee_Paid).toLowerCase();\n\n    const emailValid = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);\n    const phoneValid = /^[6-9]\\d{9}$/.test(phone);\n\n    const feeStatus =\n        fee === \"yes\" ? \"Yes\" :\n        fee === \"no\" ? \"No\" : \"Unknown\";\n\n    return {\n        json: {\n            Student_ID: cleanText(row.Student_ID).toUpperCase(),\n            Name: titleCase(row.Name),\n            Email: email,\n            Phone: phone,\n            Course: course,\n            Fee_Paid: feeStatus,\n            City: titleCase(row.City),\n            Enrolled_Date: normalizeDate(row.Enrolled_Date),\n\n            Email_Valid: emailValid,\n            Phone_Valid: phoneValid,\n\n            Duplicate_Key: emailValid\n                ? JSON.stringify([email, course])\n                : `invalid-email-row-${index}`\n        },\n        pairedItem: { item: index }\n    };\n});\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        32,
+        -96
+      ],
+      "id": "7c739a9e-2be4-4372-8d80-67b766dbeeb8",
+      "name": "Clean Student Data"
+    },
+    {
+      "parameters": {
+        "compare": "selectedFields",
+        "fieldsToCompare": "Duplicate_Key",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.removeDuplicates",
+      "typeVersion": 2,
+      "position": [
+        256,
+        -96
+      ],
+      "id": "ce1a666b-d5ca-4c82-b855-926475f89fbf",
+      "name": "Remove Duplicates"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "0db89cf4-c4f7-49b2-ab50-e773ac9e8078",
+              "leftValue": "={{ $json.Fee_Paid }}",
+              "rightValue": "Yes",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            },
+            {
+              "id": "c5b1fee0-7a42-46a7-b4d3-2ec5f46b81e6",
+              "leftValue": "={{ $json.Email_Valid }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.4,
+      "position": [
+        480,
+        -96
+      ],
+      "id": "eb0dcbb2-ecb4-4862-ae31-816b9b912c66",
+      "name": "Filter Eligible Students"
+    },
+    {
+      "parameters": {
+        "options": {
+          "delimiter": ",",
+          "fileName": "student_enrollment_cleaned.csv",
+          "headerRow": true
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.2,
+      "position": [
+        704,
+        -96
+      ],
+      "id": "bd92dd0f-aa2d-4535-83c3-a7fc174201a2",
+      "name": "Convert to File"
+    },
+    {
+      "parameters": {
+        "name": "student_enrollment_cleaned.csv",
+        "driveId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "My Drive"
+        },
+        "folderId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1ueK7ntmqYXEZRoE5OMGxnHfpwOspAIyc"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        1600,
+        0
+      ],
+      "id": "a3cdaeca-6caa-4539-a254-de0b84d3bb73",
+      "name": "Upload file",
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "16EFhuyhXr1wkOAu",
+          "name": "Google Drive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "fileFolder",
+        "searchMethod": "query",
+        "queryString": "name = 'student_enrollment_cleaned.csv' and trashed = false and '1ueK7ntmqYXEZRoE5OMGxnHfpwOspAIyc' in parents",
+        "returnAll": true,
+        "filter": {},
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        928,
+        -96
+      ],
+      "id": "9ffbb36d-ebcf-4b6a-bcb7-8de451df1eed",
+      "name": "Search files and folders",
+      "alwaysOutputData": true,
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "16EFhuyhXr1wkOAu",
+          "name": "Google Drive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const matches = $input.all()\n    .filter(item => item.json.id);\n\nif (matches.length > 1) {\n    throw new Error(\n        \"Multiple output files found. Resolve duplicates before continuing.\"\n    );\n}\n\nconst originalFile = $(\"Convert to File\").first();\n\nif (!originalFile.binary?.data) {\n    throw new Error(\"Generated CSV file is missing.\");\n}\n\nreturn [{\n    json: {\n        fileExists: matches.length === 1,\n        fileId: matches[0]?.json.id || null,\n        fileName: \"student_enrollment_cleaned.csv\"\n    },\n    binary: originalFile.binary\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1152,
+        -96
+      ],
+      "id": "83063b58-3103-4f55-a155-f3991fad8d52",
+      "name": "Prepare File Upsert"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "2064f869-4261-4bfc-abbc-e73f79d977e3",
+              "leftValue": "={{ $json.fileExists }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1376,
+        -96
+      ],
+      "id": "7bde33fd-415d-4a8d-a065-19f06ab6aa8e",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "fileId": {
+          "__rl": true,
+          "value": "={{ $json.fileId }}",
+          "mode": "id"
+        },
+        "changeFileContent": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        1600,
+        -192
+      ],
+      "id": "3773e08a-5a6b-43b4-af77-8b5b28aac3d2",
+      "name": "Update file",
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "16EFhuyhXr1wkOAu",
+          "name": "Google Drive account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Download file",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download file": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Clean Student Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Clean Student Data": {
+      "main": [
+        [
+          {
+            "node": "Remove Duplicates",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Remove Duplicates": {
+      "main": [
+        [
+          {
+            "node": "Filter Eligible Students",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Eligible Students": {
+      "main": [
+        [
+          {
+            "node": "Convert to File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert to File": {
+      "main": [
+        [
+          {
+            "node": "Search files and folders",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search files and folders": {
+      "main": [
+        [
+          {
+            "node": "Prepare File Upsert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare File Upsert": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Update file",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Upload file",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "04857b5f-bfe6-4103-b9bf-c59124ec2a50",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "815b2a47763ab870f8d30cbb6a87c3d472acc16faf9fa6204d2364bd793f3e3a"
+  },
+  "nodeGroups": [],
+  "id": "UD7GL6npiIQnJAe3",
+  "tags": []
+}
