@@ -1,0 +1,142 @@
+{
+  "name": "Student Enrollment Report - Email Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1Be2eexjeXvFsb57VHZ_durWESU2vIZjlbu3PZsA3Fg8",
+          "mode": "list",
+          "cachedResultName": "Student Enrollment Report",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Be2eexjeXvFsb57VHZ_durWESU2vIZjlbu3PZsA3Fg8/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Be2eexjeXvFsb57VHZ_durWESU2vIZjlbu3PZsA3Fg8/edit#gid=0"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -384,
+        -32
+      ],
+      "id": "d83c34e8-b7eb-4047-92f9-0d384e2a30af",
+      "name": "Get row(s) in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "BYqHNlD6FnH1cT0I",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// 1. Retrieve and normalize all student records\nconst students = $input.all()\n    .map(item =>\n        Object.fromEntries(\n            Object.entries(item.json).map(([key, value]) => [\n                key.trim(),\n                typeof value === \"string\" ? value.trim() : value\n            ])\n        )\n    )\n    .filter(row =>\n        row.Student_ID && row.Name && row.Course && row.Status\n    );\n\n// 2. Handle empty sheet or no valid records\nif (students.length === 0) {\n    console.log(\"No valid student records found. Email skipped.\");\n    return [];\n}\n\n// 3. Calculate enrollment summary\nconst total = students.length;\n\nconst confirmed = students.filter(\n    row => row.Status.toLowerCase() === \"confirmed\"\n).length;\n\nconst pending = students.filter(\n    row => row.Status.toLowerCase() === \"pending\"\n).length;\n\nconst cancelled = students.filter(\n    row => row.Status.toLowerCase() === \"cancelled\"\n).length;\n\nconst other = total - confirmed - pending - cancelled;\n\n// 4. Escape spreadsheet values for safe HTML rendering\nfunction escapeHtml(value) {\n    return String(value ?? \"\").replace(/[&<>\"']/g, char => ({\n        \"&\": \"&amp;\",\n        \"<\": \"&lt;\",\n        \">\": \"&gt;\",\n        '\"': \"&quot;\",\n        \"'\": \"&#39;\"\n    })[char]);\n}\n\n// 5. Generate dynamic table rows\nconst tableRows = students.map(student => {\n    const status = student.Status.toLowerCase();\n\n    const color =\n        status === \"confirmed\" ? \"#15803d\" :\n        status === \"pending\" ? \"#b45309\" :\n        status === \"cancelled\" ? \"#dc2626\" :\n        \"#475569\";\n\n    return `\n        <tr>\n            <td>${escapeHtml(student.Student_ID)}</td>\n            <td>${escapeHtml(student.Name)}</td>\n            <td>${escapeHtml(student.Course)}</td>\n            <td style=\"color:${color};font-weight:bold;\">\n                ${escapeHtml(student.Status)}\n            </td>\n        </tr>\n    `;\n}).join(\"\");\n\n// 6. Generate report date\nconst reportDate = new Date().toLocaleDateString(\"en-IN\", {\n    timeZone: \"Asia/Kolkata\",\n    day: \"2-digit\",\n    month: \"short\",\n    year: \"numeric\"\n});\n\n// 7. Generate email subject\nconst subject = `Student Enrollment Report - ${reportDate}`;\n\n// 8. Generate HTML email body\nconst body = `\n<div style=\"font-family:Arial,sans-serif;color:#334155;\n            max-width:750px;margin:auto;\">\n\n    <div style=\"background:#1e3a5f;color:white;\n                padding:20px;border-radius:8px;\">\n        <h2 style=\"margin:0;\">Student Enrollment Report</h2>\n        <p>Report Date: ${reportDate}</p>\n    </div>\n\n    <p>Hi Team,</p>\n\n    <p>Please find the latest student enrollment\n       summary below.</p>\n\n    <h3>Enrollment Summary</h3>\n\n    <table cellpadding=\"12\" cellspacing=\"0\"\n           style=\"width:100%;text-align:center;\n                  background:#f1f5f9;\">\n        <tr>\n            <td>Total<br><h2>${total}</h2></td>\n            <td style=\"color:#15803d;\">\n                Confirmed<br><h2>${confirmed}</h2>\n            </td>\n            <td style=\"color:#b45309;\">\n                Pending<br><h2>${pending}</h2>\n            </td>\n            <td style=\"color:#dc2626;\">\n                Cancelled<br><h2>${cancelled}</h2>\n            </td>\n        </tr>\n    </table>\n\n    ${other > 0 ? `<p>Other statuses: ${other}</p>` : \"\"}\n\n    <h3>Student Enrollment Details</h3>\n\n    <table border=\"1\" cellpadding=\"10\" cellspacing=\"0\"\n           style=\"width:100%;border-collapse:collapse;\n                  border-color:#cbd5e1;\">\n        <thead>\n            <tr style=\"background:#1e3a5f;color:white;\">\n                <th>Student ID</th>\n                <th>Name</th>\n                <th>Course</th>\n                <th>Status</th>\n            </tr>\n        </thead>\n        <tbody>\n            ${tableRows}\n        </tbody>\n    </table>\n\n    <p>Regards,<br>\n       <strong>Student Enrollment Automation Bot</strong>\n    </p>\n\n    <hr style=\"border:1px solid #e2e8f0;\">\n\n    <p style=\"font-size:12px;color:#64748b;\">\n        This is an automatically generated report.\n    </p>\n</div>\n`;\n\n// 9. Return a single email payload\nreturn [{\n    json: {\n        subject,\n        body,\n        summary: {\n            total,\n            confirmed,\n            pending,\n            cancelled,\n            other\n        }\n    }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -160,
+        -32
+      ],
+      "id": "79170ebd-a4c6-4bbd-b915-f2bd2d29eea0",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "sendTo": "diveethsivan10@gmail.com",
+        "subject": "={{ $json.subject }}",
+        "message": "={{ $json.body }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.3,
+      "position": [
+        64,
+        -32
+      ],
+      "id": "3010c09f-db1b-4f71-be1a-b237be6b4dc5",
+      "name": "Send a message",
+      "webhookId": "48f8470f-f179-4f7d-8eda-005ae34137d9",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "HYUoB1Q1Q8CAJYZD",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        -592,
+        -32
+      ],
+      "id": "e44a8753-5ba8-4bc4-bbad-a33fed34b01a",
+      "name": "Schedule Trigger"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Get row(s) in sheet": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get row(s) in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "d11df9d5-b9c1-419e-b4d8-082ea9ba4187",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "815b2a47763ab870f8d30cbb6a87c3d472acc16faf9fa6204d2364bd793f3e3a"
+  },
+  "nodeGroups": [],
+  "id": "rJ9zZm42lHCrOkKO",
+  "tags": []
+}
