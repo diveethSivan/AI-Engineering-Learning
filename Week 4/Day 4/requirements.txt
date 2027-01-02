@@ -1,0 +1,9 @@
+# Python 3.12; direct application dependencies.
+# Versions recorded in the existing assignment environment.
+crewai==1.15.56
+crewai-tools==1.15.56
+openai==2.54.0
+pydantic==2.14.4
+python-dotenv==1.2.5
+# Optional token-estimation feature; exact installed version was not recorded.
+tiktoken
